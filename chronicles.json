@@ -226,6 +226,13 @@
           "label": "Comment",
           "value": "TLO respectfully submits the following for the consideration of the Compass record.\n\nIn the course of a routine assessment instrument (hereafter “the quiz”), administered in T5 at 11:30 AM, twenty-four (24) of twenty-five (25) members of 10A furnished the response “McKiffon” to each and every item, including Item 1: “Simplify 3x + 2x.” TLO wishes to note, for the avoidance of doubt, that the answer is 5x, and has always been 5x, and that McKiffon is not a like term.\n\nTLO's initial hypothesis was the clandestine release of a novel large language model. TLO has personally benchmarked every model released this calendar year and can state with confidence that none bears this name. TLO is accordingly both impressed and gravely perturbed.\n\nThe sole dissenting party, Archie VANTERPOOL, answered “5x” and annotated his margin thus: “Sir, have you checked the computer?” TLO, misreading the room (in hindsight, literally), dismissed this as impertinence and proceeded with the lesson. TLO regrets the error."
         }
+      ],
+      "comments": [
+        {
+          "author": "Alex ANTINIDIS",
+          "text": "Auto-reply: Thank you for your message. I am currently on leave until Monday 1 March and will have limited access to email. For urgent IT matters, please try turning it off and on again. Regards, Alex ANTINIDIS (AAN), IT Support",
+          "time": "Feb 12, 2027 at 3:31pm"
+        }
       ]
     },
     {
@@ -570,9 +577,19 @@
       ],
       "comments": [
         {
+          "author": "Len REDOUGH",
+          "text": "LRE has logged an IT ticket (#4471, priority: Urgent, category: “Computer running without power / controlling minds”).",
+          "time": "Feb 19, 2027 at 9:58am"
+        },
+        {
           "author": "Mavis FLOX",
           "text": "Legend, Len. That's the best experimental design this school has seen since 2019. I'm booking T5 out of the timetable for the rest of the week.",
           "time": "Feb 19, 2027 at 10:03am"
+        },
+        {
+          "author": "Alex ANTINIDIS",
+          "text": "Auto-reply: Thank you for your message. I am currently on leave until Monday 1 March and will have limited access to email. For urgent IT matters, please try turning it off and on again. Regards, Alex ANTINIDIS (AAN), IT Support",
+          "time": "Feb 19, 2027 at 9:59am"
         }
       ]
     },
@@ -625,6 +642,18 @@
         {
           "label": "Comment",
           "value": "Amira was livestreaming outside T5 with the caption “ROOM OF THE FUTURE 🔥.” She had 41,000 viewers, all with usernames that began with “mckiffon_bot_.” MFL confiscated the phone. While she was there, MFL also confiscated the T5 mouse, on the principle that you can't mind-control anyone if you can't click anything. MFL then watched the cursor keep moving by itself. MFL has given the mouse back, as it obviously wasn't doing anything."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Mavis FLOX",
+          "text": "Ticket #4471 bumped to Critical. Also emailed Alex directly. And texted. And left a note on his car, which I've just realised has been in the car park for three weeks.",
+          "time": "Feb 20, 2027 at 11:45am"
+        },
+        {
+          "author": "Alex ANTINIDIS",
+          "text": "Auto-reply: Thank you for your message. I am currently on leave until Monday 1 March and will have limited access to email. For urgent IT matters, please try turning it off and on again. Regards, Alex ANTINIDIS (AAN), IT Support",
+          "time": "Feb 20, 2027 at 11:46am"
         }
       ]
     },
@@ -899,6 +928,48 @@
           "author": "Giorgios TZIPOPOLOUS",
           "text": "Acceptable.",
           "time": "Feb 27, 2027 at 9:41pm"
+        }
+      ]
+    },
+    {
+      "id": "410395",
+      "student": "Computer T5",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Alex ANTINIDIS",
+      "rating": "Grey",
+      "recorded": "Mar 1, 2027 at 8:47am",
+      "occurred": "Mar 1, 2027 at 8:15am",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "Back from leave. Working through the ticket backlog (147 tickets). Ticket #4471 resolved."
+        },
+        {
+          "label": "Details",
+          "value": "AAN returned this morning to 147 tickets, 212 emails, a note on his car and a computer enrolled as a student in 10Z.\n\nHave read the chronicles. Have read them again.\n\nInspected the T5 computer. It is not plugged in. It has never been plugged in. AAN never connected it in 2009 because the power point in T5 doesn't work; it has been on the maintenance list since 2009. Whatever was running it was not electricity.\n\nFound a sticky note inside the case: “Back soon. J. McK.”\n\nAction taken: Turned it off and on again. It did not turn back on. Removed it to the IT office. Have put a fresh 2009 model in T5 at JSO's request. Ticket #4471 closed.\n\nAlso fixed the staffroom coffee machine, which CMI had plugged back into the projector."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Mavis FLOX",
+          "text": "Welcome back, mate. You missed a lot. I made a dashboard.",
+          "time": "Mar 1, 2027 at 8:55am"
+        },
+        {
+          "author": "Alex ANTINIDIS",
+          "text": "I saw. Ticket #4502 is about the dashboard.",
+          "time": "Mar 1, 2027 at 8:56am"
+        },
+        {
+          "author": "Giorgios TZIPOPOLOUS",
+          "text": "Welcome back. Check the sticky note for fingerprints.",
+          "time": "Mar 1, 2027 at 9:02am"
+        },
+        {
+          "author": "Alex ANTINIDIS",
+          "text": "Sticky note is gone. The computer in the IT office is also gone. The door was locked.",
+          "time": "Mar 1, 2027 at 9:30am"
         }
       ]
     }

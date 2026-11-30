@@ -15,6 +15,7 @@ All characters are fictional. Staff are referred to by their code in chronicles.
 | Mick NORLIN | MNO | English Teacher | Good-looking, smart and wise. A side character. | Measured and literary; sees the bigger picture. |
 | Craig MICHAELSON | CMI | PE Teacher | "Incredibly smart for a PE teacher," which puts him at average IQ. | Confident, a little off; sporting metaphors. |
 | Chairman HARRIOT | CHA | Union President | Fights for the workers' (teachers') rights. | Cites the agreement, clauses and workload. |
+| Alex ANTINIDIS | AAN | IT Support | On leave for the whole story; his auto-reply answers every urgent ticket. Returns at the very end. | Dry ticket-speak: ticket numbers, “resolved”, “closed”. |
 | Johnny McKIFFON | JMC | **Antagonist** (outside the school) | A rogue who likes killing education. Not on staff, so he appears in chronicles only through other people: calls, emails, visits, meetings. | Never writes chronicles himself. Seen only through what others record. |
 
 ## Students (spread across Years 7-12)
