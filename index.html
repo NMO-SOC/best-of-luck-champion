@@ -18,6 +18,7 @@
   .tabs a { padding: 6px 12px; border: 1px solid #cfe0f3; border-radius: 4px; color: #1a6fc9; text-decoration: none; font-size: .9rem; }
   .tabs a.on { background: #1a6fc9; color: #fff; border-color: #1a6fc9; }
   h2 { font-weight: 600; font-size: 1.2rem; color: #333; margin: 0 0 4px; }
+  a.book { color: #1a6fc9; text-decoration: none; }
   .disclaimer { font-size: .8rem; color: #777; font-style: italic; margin: 0 0 14px; }
   .range { color: #666; font-size: .9rem; margin-bottom: 18px; }
   .student { display: flex; align-items: center; gap: 12px; margin: 28px 0 10px; color: #1a6fc9; font-weight: 600; font-size: 1.05rem; }
@@ -74,10 +75,11 @@ const STORIES = [
   { file: 'story2.json', title: "Yugo Your Way, I'll Go Mine" },
 ];
 const Q = new URLSearchParams(location.search);
-const S = Math.min(Math.max(+Q.get('s') || 0, 0), STORIES.length - 1);
+const S = Q.has('s') ? Math.min(Math.max(+Q.get('s') || 0, 0), STORIES.length - 1) : null; // null = all books
+const here = S === null ? '' : `s=${S}&`;
 const av = n => CODES[n] ? `<img class="av" src="img/${CODES[n]}.jpg" alt="${esc(n)}">` : `<div class="av">${esc(initials(n))}</div>`;
 
-const who = n => `<a class="pl" href="?s=${S}&p=${encodeURIComponent(n)}">${esc(n)}</a>`;
+const who = n => `<a class="pl" href="?${here}p=${encodeURIComponent(n)}">${esc(n)}</a>`;
 const people = e => [e.student, e.author, ...(e.involved || []), ...(e.victim || []), ...(e.witnesses || []), ...(e.comments || []).map(c => c.author)];
 
 function field(f) {
@@ -96,7 +98,7 @@ function card(e) {
   <div class="card ${rating}">
     <div class="head"><span class="dots">···</span>
       <div class="title">${esc(e.template)}</div>
-      <div class="cat">${esc(e.category)}</div>
+      <div class="cat">${esc(e.category)}${S === null ? ` &middot; <a class="book" href="?s=${e.book}#${esc(e.id)}">Book ${e.book + 1}</a>` : ''}</div>
       <div class="author">${av(e.author)}${who(e.author)}</div>
       <div class="meta"><a href="#${esc(e.id)}" id="${esc(e.id)}">#${esc(e.id)}</a>${e.points != null ? ` &bull; Points: ${e.points > 0 ? '+' : ''}${esc(e.points)}` : ''}</div>
       ${tags}
@@ -111,15 +113,17 @@ function card(e) {
   </div>`;
 }
 
-document.getElementById('tabs').innerHTML = STORIES.map((t, i) => `<a href="?s=${i}" class="${i === S ? 'on' : ''}">Book ${i + 1}: ${esc(t.title)}</a>`).join('');
-document.getElementById('stitle').textContent = STORIES[S].title;
-document.title = STORIES[S].title + ' · The Chronicle of Chronicles';
-fetch(STORIES[S].file, { cache: "no-store" }).then(r => r.json()).then(d => {
+document.getElementById('tabs').innerHTML = `<a href="./" class="${S === null ? 'on' : ''}">All chronicles</a>` + STORIES.map((t, i) => `<a href="?s=${i}" class="${i === S ? 'on' : ''}">Book ${i + 1}: ${esc(t.title)}</a>`).join('');
+document.getElementById('stitle').textContent = S === null ? 'All chronicles' : STORIES[S].title;
+document.title = (S === null ? '' : STORIES[S].title + ' · ') + 'The Chronicle of Chronicles';
+const books = S === null ? STORIES.map((_, i) => i) : [S];
+Promise.all(books.map(i => fetch(STORIES[i].file, { cache: "no-store" }).then(r => r.json()).then(d => (d.entries.forEach(e => e.book = i), d))))
+.then(ds => ({ range: ds[0].range, entries: ds.flatMap(d => d.entries) })).then(d => {
   document.getElementById('range').innerHTML = d.range ? `Showing entries made between:<br>${esc(d.range)}` : '';
   const p = Q.get('p');
   const mentions = e => { const t = JSON.stringify(e); return t.includes(p) || new RegExp('\\b' + (CODES[p] || p.split(' ')[0]) + '\\b').test(t); };
   const list = p ? d.entries.filter(e => people(e).includes(p) || mentions(e)) : d.entries;
-  document.getElementById('feed').innerHTML = (p ? `<div class="profile">${av(p)}<div><div class="pname">${esc(p)}</div><div class="pcount">${list.length} linked chronicle${list.length === 1 ? '' : 's'} &middot; <a href="?s=${S}">Show all</a></div></div></div>` : '') + list.map(card).join('');
+  document.getElementById('feed').innerHTML = (p ? `<div class="profile">${av(p)}<div><div class="pname">${esc(p)}</div><div class="pcount">${list.length} linked chronicle${list.length === 1 ? '' : 's'} &middot; <a href="?${here.slice(0, -1)}">Show all</a></div></div></div>` : '') + list.map(card).join('');
   if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
 });
 </script>
