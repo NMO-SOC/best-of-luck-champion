@@ -43,7 +43,7 @@ General Academic Observation; Unsatisfactory / Late Work Notice; Awards Ceremony
 
 ---
 
-# The Chronicled (novel)
+# The Chronicle of Chronicles (novel)
 
 An epistolary novel told through Compass-style chronicle entries. Every school, teacher and student in it is fictional.
 
