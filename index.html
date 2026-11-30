@@ -60,7 +60,7 @@
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const initials = n => n.split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
 const PHOTOS = { 'Mavis FLOX': 'MFL', 'Greg TZIPOPOLOUS': 'GTA', 'Slant RIDER': 'SRI', 'Len REDOUGH': 'LRE', 'Tim LOANIN': 'TLO',
-  'John SONG': 'JSO', 'Mick NORLIN': 'MNO', 'Craig MICHAELSON': 'CMI', 'Chairman HARRIOT': 'CHA', 'Alex ANTINIDIS': 'AAN' };
+  'John SONG': 'JSO', 'Mick NORLIN': 'MNO', 'Craig MICHAELSON': 'CMI', 'Chairman HARRIOT': 'CHI', 'Alex ANTINIDIS': 'AAN' };
 const av = n => PHOTOS[n] ? `<img class="av" src="img/${PHOTOS[n]}.jpg" alt="${esc(n)}">` : `<div class="av">${esc(initials(n))}</div>`;
 
 const who = n => `<a class="pl" href="?p=${encodeURIComponent(n)}">${esc(n)}</a>`;
