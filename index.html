@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Chronicled</title>
+<link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  body { font-family: Cabin, Arial, sans-serif; background: #fff; color: #333; margin: 0; padding: 24px 12px; }
+  main { max-width: 680px; margin: 0 auto; }
+  h1 { font-weight: 600; font-size: 1.4rem; color: #555; margin: 0 0 4px; }
+  .range { color: #666; font-size: .9rem; margin-bottom: 18px; }
+  .student { display: flex; align-items: center; gap: 12px; margin: 28px 0 10px; color: #1a6fc9; font-weight: 600; font-size: 1.05rem; }
+  .card { border: 1px solid #ddd; border-top: 4px solid #777; border-radius: 4px; background: #f2f2f2; margin-bottom: 18px; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+  .card.amber { border-top-color: #d9601a; background: #fdefd6; }
+  .card.red { border-top-color: #e2412e; background: #fde9e6; }
+  .card.yellow { border-top-color: #e8e08a; background: #fafaa0; }
+  .head { padding: 12px 16px; border-bottom: 1px solid #ccc; position: relative; }
+  .dots { position: absolute; right: 16px; top: 8px; font-size: 1.4rem; color: #444; letter-spacing: 1px; }
+  .title { font-size: 1.1rem; font-weight: 600; }
+  .cat { color: #666; font-size: .9rem; margin-top: 2px; }
+  .author { display: flex; align-items: center; gap: 10px; margin: 10px 0 8px; }
+  .meta { font-size: .85rem; } .meta a { color: #1a6fc9; text-decoration: none; }
+  .involved { font-size: .85rem; color: #777; margin-top: 4px; } .involved b { color: #1a6fc9; font-weight: 400; }
+  .body { padding: 12px 16px; font-size: .92rem; line-height: 1.5; }
+  .field { margin-bottom: 10px; }
+  .label { font-weight: 600; color: #333; }
+  .value { color: #666; white-space: pre-wrap; }
+  .note { color: #777; font-size: .82rem; }
+  .inline .label { display: inline; } .inline .value { display: inline; }
+  .foot { padding: 10px 16px; border-top: 1px solid #ccc; font-size: .85rem; }
+  .foot .row2 { color: #555; margin-top: 8px; display: flex; gap: 14px; align-items: center; }
+  .sq { display: inline-block; width: 11px; height: 11px; background: #888; margin-right: 4px; vertical-align: -1px; }
+  .amber .sq { background: #d9601a; } .red .sq { background: #e2412e; }
+  .comment { background: #fff; border-top: 1px solid #ddd; padding: 12px 16px; font-size: .92rem; }
+  .comment .who { display: flex; align-items: center; gap: 10px; color: #1a6fc9; margin-bottom: 8px; }
+  .comment .when { color: #777; font-size: .8rem; margin-top: 8px; }
+  .addc { background: #fff; padding: 8px 12px; border-top: 1px solid #ddd; }
+  .addc div { border: 1px solid #bbb; border-radius: 3px; padding: 4px 8px; color: #888; font-size: .9rem; }
+  .av { width: 36px; height: 36px; border-radius: 50%; background: #5b8fd6; color: #fff; display: grid; place-items: center; font-size: .8rem; font-weight: 600; flex: none; }
+  .student .av { width: 48px; height: 48px; background: #8a5a44; }
+</style>
+</head>
+<body>
+<main>
+  <h1>The Chronicled</h1>
+  <div class="range" id="range"></div>
+  <div id="feed"></div>
+</main>
+<script>
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const initials = n => n.split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
+const av = n => `<div class="av">${esc(initials(n))}</div>`;
+
+function field(f) {
+  return `<div class="field${f.inline ? ' inline' : ''}"><div class="label">${esc(f.label)}:</div> <div class="value">${esc(f.value)}</div>${f.note ? `<div class="note">${esc(f.note)}</div>` : ''}</div>`;
+}
+
+function card(e) {
+  const rating = (e.rating || 'Grey').toLowerCase();
+  const tags = ['involved', 'victim', 'witnesses'].filter(k => e[k]?.length)
+    .map(k => `<div class="involved">${k[0].toUpperCase() + k.slice(1)}: <b>${e[k].map(esc).join(', ')}</b></div>`).join('');
+  const comments = (e.comments || []).map(c => `
+    <div class="comment"><div class="who">${av(c.author)}${esc(c.author)}<span class="dots" style="position:static;margin-left:auto">···</span></div>
+    <div>${esc(c.text)}</div><div class="when">${esc(c.time)}</div></div>`).join('');
+  return `
+  <div class="student">${av(e.student)}${esc(e.student)}</div>
+  <div class="card ${rating}">
+    <div class="head"><span class="dots">···</span>
+      <div class="title">${esc(e.template)}</div>
+      <div class="cat">${esc(e.category)}</div>
+      <div class="author">${av(e.author)}${esc(e.author)}</div>
+      <div class="meta"><a href="#${esc(e.id)}" id="${esc(e.id)}">#${esc(e.id)}</a>${e.points != null ? ` &bull; Points: ${e.points > 0 ? '+' : ''}${esc(e.points)}` : ''}</div>
+      ${tags}
+    </div>
+    <div class="body">${(e.fields || []).map(field).join('')}</div>
+    <div class="foot">
+      <b>Recorded:</b> ${esc(e.recorded)} &nbsp; <b>Occurred:</b> ${esc(e.occurred)}
+      <div class="row2"><span>&#128275; ${esc(e.level || 'Level 1')}</span><span><span class="sq"></span>Rating: ${esc(e.rating || 'Grey')}</span></div>
+    </div>
+    ${comments}
+    <div class="addc"><div>Add a comment</div></div>
+  </div>`;
+}
+
+fetch('chronicles.json').then(r => r.json()).then(d => {
+  document.getElementById('range').innerHTML = d.range ? `Showing entries made between:<br>${esc(d.range)}` : '';
+  document.getElementById('feed').innerHTML = d.entries.map(card).join('');
+});
+</script>
+</body>
+</html>

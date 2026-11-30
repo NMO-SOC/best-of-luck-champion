@@ -40,3 +40,32 @@ General Academic Observation; Unsatisfactory / Late Work Notice; Awards Ceremony
 **S1-S4 Behaviour Record** - Support 1, Support 2
 - S1: Student was talking over ABC during instruction. Reminder given.
 - S2: Continued to distract peers. ABC moved the student's seat and discussed expectations; the student worked well afterwards.
+
+---
+
+# The Chronicled (novel)
+
+An epistolary novel told through Compass-style chronicle entries. Every school, teacher and student in it is fictional.
+
+- `chronicles.json`: the story. Each entry is one chronicle card, listed in reading order.
+- `index.html`: shows the entries as Compass feed cards. Live at https://nmo-soc.github.io/best-of-luck-champion/
+
+## Entry format
+```json
+{
+  "id": "100001",
+  "student": "First LAST",
+  "template": "S1-S4 Behaviour Record",
+  "category": "Attitude/Behaviour",
+  "author": "First LAST",
+  "points": -1,
+  "rating": "Grey | Amber | Red | Yellow",
+  "level": "Level 1",
+  "recorded": "yesterday at 3:22 PM",
+  "occurred": "yesterday at 3:10 PM",
+  "involved": ["..."], "victim": ["..."], "witnesses": ["..."],
+  "fields": [ { "label": "S1", "value": "...", "note": "optional grey small print", "inline": false } ],
+  "comments": [ { "author": "First LAST", "text": "...", "time": "..." } ]
+}
+```
+To preview locally, run `python -m http.server` and open http://localhost:8000.

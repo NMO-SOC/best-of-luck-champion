@@ -1,0 +1,43 @@
+{
+  "range": "01/01/2027 - 31/12/2027",
+  "entries": [
+    {
+      "id": "100001",
+      "student": "Sample STUDENT",
+      "template": "S1-S4 Behaviour Record",
+      "category": "Attitude/Behaviour",
+      "author": "Sample TEACHER",
+      "points": -1,
+      "rating": "Amber",
+      "level": "Level 1",
+      "recorded": "2 hours ago",
+      "occurred": "3 hours ago",
+      "fields": [
+        { "label": "Level of Support Provided", "value": "Support 1 - Verbal Warning\nSupport 2 - Coconstructed Plan" },
+        { "label": "Describe the behaviour", "value": "Briefly describe the behaviour and teacher intervention that led to each support level being offered.", "inline": true },
+        { "label": "S1", "value": "Placeholder entry. Replace with the first chapter." },
+        { "label": "S2", "value": "Placeholder." },
+        { "label": "Reflective Detention (S3)", "value": "No", "note": "(In the case of S3, a reflective detention should be issued by the classroom teacher. Tick the box to indicate that the detention has occurred.)" },
+        { "label": "Parental Contact (S3)", "value": "No", "note": "(In the case of S3, parental contact should be made by the classroom teacher. Tick the box to indicate that parental contact has been made. )" }
+      ],
+      "comments": [
+        { "author": "Sample TEACHER", "text": "Placeholder comment.", "time": "2 hours ago" }
+      ]
+    },
+    {
+      "id": "100002",
+      "student": "Sample STUDENT",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Another TEACHER",
+      "rating": "Grey",
+      "recorded": "yesterday at 3:22 PM",
+      "occurred": "yesterday at 3:10 PM",
+      "involved": ["Other STUDENT"],
+      "fields": [
+        { "label": "Overview", "value": "Placeholder overview." },
+        { "label": "Details", "value": "Placeholder details." }
+      ]
+    }
+  ]
+}
