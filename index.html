@@ -75,7 +75,7 @@ const STORIES = [
 ];
 const Q = new URLSearchParams(location.search);
 const S = Math.min(Math.max(+Q.get('s') || 0, 0), STORIES.length - 1);
-const av = n => PHOTOS[n] ? `<img class="av" src="img/${PHOTOS[n]}.jpg" alt="${esc(n)}">` : `<div class="av">${esc(initials(n))}</div>`;
+const av = n => CODES[n] ? `<img class="av" src="img/${CODES[n]}.jpg" alt="${esc(n)}">` : `<div class="av">${esc(initials(n))}</div>`;
 
 const who = n => `<a class="pl" href="?s=${S}&p=${encodeURIComponent(n)}">${esc(n)}</a>`;
 const people = e => [e.student, e.author, ...(e.involved || []), ...(e.victim || []), ...(e.witnesses || []), ...(e.comments || []).map(c => c.author)];
