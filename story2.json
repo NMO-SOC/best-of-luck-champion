@@ -1,0 +1,789 @@
+{
+  "range": "01/01/2027 - 31/12/2027",
+  "entries": [
+    {
+      "id": "420003",
+      "student": "Zara KHOURY",
+      "template": "Communication Log",
+      "category": "Staff",
+      "author": "Greg TZIPOPOLOUS",
+      "rating": "Grey",
+      "recorded": "May 3, 2027 at 8:02am",
+      "occurred": "May 3, 2027 at 8:00am",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "Pupil-free day Monday 10 May. Whole-staff PD: “Yugoslavisation: Brotherhood and Unity in Learning.” Presenter: Dr J. McKendrick, Federated Learning Institute. Attendance compulsory.\n\nRecorded against Zara because she knew before the staff did."
+        }
+      ],
+      "comments": [
+        {
+          "author": "John SONG",
+          "text": "We did something very like this in 1998. It was called “Integrated Studies.” It lasted until Week 4. JSO still has the roster.",
+          "time": "May 3, 2027 at 8:20am"
+        },
+        {
+          "author": "Jane STOOEY",
+          "text": "Which room is the PD in?",
+          "time": "May 3, 2027 at 8:31am"
+        },
+        {
+          "author": "Greg TZIPOPOLOUS",
+          "text": "Gym. It's in the email.",
+          "time": "May 3, 2027 at 8:32am"
+        },
+        {
+          "author": "Jane STOOEY",
+          "text": "Which email?",
+          "time": "May 3, 2027 at 9:47am"
+        }
+      ]
+    },
+    {
+      "id": "420018",
+      "student": "Zara KHOURY",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Mick NORLIN",
+      "rating": "Grey",
+      "recorded": "May 10, 2027 at 4:40pm",
+      "occurred": "May 10, 2027 at 9:00am",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "Notes from today's PD, for staff who were absent or, like JST, in the wrong building."
+        },
+        {
+          "label": "Details",
+          "value": "Dr McKendrick told us that our learning areas are “isolated republics” and that isolation is the enemy of learning. From Monday we are to unite into one Federation. There are four pillars:\n\n1. Federated Lessons. Every lesson is co-taught by two learning areas. Science with Art. Humanities with PE. Languages with Maths. And so on.\n2. The Federal Cupboard. All resources from all learning areas go into one shared store room (the old Home Ec pantry).\n3. The Rotating Presidency. Leadership of the Federation rotates daily between learning areas, so that no area dominates.\n4. The motto: “Brotherhood and Unity of Learning.” It is to be displayed in every room.\n\nWe finished with cross-faculty trust falls. Science caught Art. Art did not catch Science, but they did sketch the fall, and it was quite good.\n\nThe presenter left by the side door before morning tea. MNO only saw him from behind, but noticed a moustache that, from the back, he would describe as a broom. MNO is sure that's nothing. A story only becomes a pattern the second time."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Chairman HARRIOT",
+          "text": "CHI notes the PD ran 47 minutes over, and that “trust falls” are not covered by clause 14 of the Agreement. CHI will be seeking time in lieu and a chiropractor.",
+          "time": "May 10, 2027 at 4:55pm"
+        },
+        {
+          "author": "Jane STOOEY",
+          "text": "Was there a PD?",
+          "time": "May 10, 2027 at 5:30pm"
+        }
+      ]
+    },
+    {
+      "id": "420031",
+      "student": "Saffron OKEKE",
+      "template": "HRRRT Points",
+      "category": "Student Achievement",
+      "author": "Neville FOTHERGILL",
+      "points": 3,
+      "rating": "Green",
+      "recorded": "May 11, 2027 at 3:30pm",
+      "occurred": "May 11, 2027 at 11:30am",
+      "fields": [
+        {
+          "label": "Value",
+          "value": "Resilience"
+        },
+        {
+          "label": "Comment",
+          "value": "First Federated Lesson with the Art departmant was a sucess beyond all expectaions. Students constructed volcanos and wrote haiku's about the exothermic decomposition of the volcano's. The reaction of sodium bicarbonate (NaHCO₃) with acetic acid (CH₃COOH) to produce sodium acetate, water and carbon dioxide was flawlessy demonstraited. Saffron's volcano was an anatomicaly accurate sculpture of a human heart that erupted out of the aorta. I have never been so moved by a chemical equasion. Definately three points."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Juniper WILDE",
+          "text": "Neville cried. I think that's a first for the Science Wing.",
+          "time": "May 11, 2027 at 3:42pm"
+        },
+        {
+          "author": "Neville FOTHERGILL",
+          "text": "I had something in my eye. It was probly carbon dioxide.",
+          "time": "May 11, 2027 at 3:44pm"
+        }
+      ]
+    },
+    {
+      "id": "420052",
+      "student": "Jaylen TUIPULOTU",
+      "template": "General Academic Observation",
+      "category": "Academic",
+      "author": "Rupert ASHCROFT",
+      "rating": "Grey",
+      "recorded": "May 13, 2027 at 5:15pm",
+      "occurred": "May 13, 2027 at 1:45pm",
+      "involved": [
+        "11B"
+      ],
+      "fields": [
+        {
+          "label": "Comment",
+          "value": "Federated Lesson (Humanities + PE) with CMI: a re-enactment of the Battle of Thermopylae, 480 BC, on the oval.\n\nBy way of background (and the students did need the background), Thermopylae was a narrow coastal pass where a Greek force of perhaps 7,000, famously led by 300 Spartans under King Leonidas, held off the vast Persian army of Xerxes for three days. The Spartans themselves had been trained from age seven in the agoge, a brutal state education system which, I explained, has some lessons for us and also a great many lessons for us about what not to do. I then spent nine minutes on the Persian supply chain, which is genuinely thrilling, and the students agreed (Jaylen said “That's actually crazy, sir,” which RAS is taking as a review).\n\nCMI allocated teams. CMI placed himself in charge of the Persians. The Persians won, in eleven seconds, which is historically inaccurate by roughly three days. Jaylen, leading the Spartans, helped every fallen Persian back to their feet, which is also historically inaccurate, but rather lovely.\n\nOn balance, a success. I have set a 2,000-word reflection. It is optional. Several students have already started it, which I find enormously encouraging and slightly suspicious."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Craig MICHAELSON",
+          "text": "History is written by the winners. CMI won. CMI would like it written down.",
+          "time": "May 13, 2027 at 5:30pm"
+        },
+        {
+          "author": "Rupert ASHCROFT",
+          "text": "Noted, Craig. It is now written down, under “historically inaccurate.”",
+          "time": "May 13, 2027 at 5:33pm"
+        }
+      ]
+    },
+    {
+      "id": "420040",
+      "student": "Harriet NG",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Mavis FLOX",
+      "rating": "Green",
+      "recorded": "May 14, 2027 at 4:00pm",
+      "occurred": "May 14, 2027 at 3:30pm",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "Week 1 of Yugoslavisation, by the numbers. I'll be honest: I came in sceptical. I'm a convert."
+        },
+        {
+          "label": "Details",
+          "value": "Engagement survey: up 34%.\nAttendance in Science + Art lessons: 97%.\nLanguages + PE “Mandarin Relay” (students sprint to a cone and order dumplings correctly in Mandarin): 100% participation, 2 sprained ankles, 0 incorrect tones.\nHumanities + Maths “Graphing the Fall of Rome”: one Year 9 asked for extra homework. I have rung his parents to check he's alright.\n\nHarriet emailed all seven learning areas at 2:14 AM to thank them individually. She also attached a 12-page reflection that nobody asked for. It was excellent.\n\nIf this keeps up I'll be making a dashboard."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Greg TZIPOPOLOUS",
+          "text": "Promising.",
+          "time": "May 14, 2027 at 4:05pm"
+        },
+        {
+          "author": "Jane STOOEY",
+          "text": "Has anyone seen my lanyard? It's blue.",
+          "time": "May 14, 2027 at 4:20pm"
+        },
+        {
+          "author": "Len REDOUGH",
+          "text": "Jane, it's around your neck.",
+          "time": "May 14, 2027 at 4:21pm"
+        }
+      ]
+    },
+    {
+      "id": "420066",
+      "student": "Anastasia GRIGORIOU",
+      "template": "S1-S4 Behaviour Record",
+      "category": "Attitude/Behaviour",
+      "author": "Eleni PAPADAKIS",
+      "points": -1,
+      "rating": "Grey",
+      "recorded": "May 17, 2027 at 3:50pm",
+      "occurred": "May 17, 2027 at 10:20am",
+      "involved": [
+        "Declan O'ROURKE"
+      ],
+      "fields": [
+        {
+          "label": "Level of Support Provided",
+          "value": "Support 1 - Verbal Warning\nSupport 2 - Coconstructed Plan"
+        },
+        {
+          "label": "Describe the behaviour",
+          "value": "Briefly describe the behaviour and teacher intervention that led to each support level being offered.",
+          "inline": true
+        },
+        {
+          "label": "S1",
+          "value": "During the Federated Languages + Maths lesson, Anastasia called Declan “a goat-footed fool whose mother was a turnip” in fluent Ancient Greek. Declan didn't understand it but reported it anyway. EPA was, privately, very impressed by her grammar, including a perfect use of the dative. Verbal warning given, gently."
+        },
+        {
+          "label": "S2",
+          "value": "EPA had a quiet chat with both students over a cup of tea. It came out that Anastasia only chose Ancient Greek “to insult people in a language teachers can't read.” EPA explained that she can read it, and also that she cares about Anastasia very much. Anastasia cried a little. Declan cried a lot. We agreed Anastasia will use her Greek only for compliments for one week. She has already called EPA “wise as Athena, warm as bread,” which EPA is not crying about."
+        },
+        {
+          "label": "Reflective Detention (S3)",
+          "value": "No",
+          "note": "(In the case of S3, a reflective detention should be issued by the classroom teacher. Tick the box to indicate that the detention has occurred.)"
+        },
+        {
+          "label": "Parental Contact (S3)",
+          "value": "No",
+          "note": "(In the case of S3, parental contact should be made by the classroom teacher. Tick the box to indicate that parental contact has been made. )"
+        }
+      ],
+      "comments": [
+        {
+          "author": "Lin ZHOU",
+          "text": "LZH made dumplings for both of them as a follow-up. Declan asked for the recipe. This is the calmest Declan has been all year.",
+          "time": "May 17, 2027 at 4:05pm"
+        },
+        {
+          "author": "Jane STOOEY",
+          "text": "Congratulations on the baby!",
+          "time": "May 17, 2027 at 4:40pm"
+        }
+      ]
+    },
+    {
+      "id": "420084",
+      "student": "Tyson WEXLER",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Jane STOOEY",
+      "rating": "Grey",
+      "recorded": "May 20, 2027 at 2:15pm",
+      "occurred": "May 18, 2027 at 9:00am",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "Room T5"
+        },
+        {
+          "label": "Details",
+          "value": "JST went to T5 for her Federated Science-Mandarin lesson with 09E on Tuesday. There was no class there. I think it might have been Wednesday. Or it might not have been my class. There was a sticky note on the wall where the computer used to be. It said “Back soon. J. McK.” I didn't know who J. McK. was so I put it in Lost Property. Tyson was there, he was also lost. He said the sticky note was “proof.” I didn't ask of what. I am recording this now because I only just found Compass."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Alex ANTINIDIS",
+          "text": "Jane. That sticky note disappeared from a locked IT office in March. Where is Lost Property?",
+          "time": "May 20, 2027 at 2:22pm"
+        },
+        {
+          "author": "Jane STOOEY",
+          "text": "I was hoping someone would know.",
+          "time": "May 20, 2027 at 3:58pm"
+        }
+      ]
+    },
+    {
+      "id": "420079",
+      "student": "Harriet NG",
+      "template": "Communication Log",
+      "category": "Staff",
+      "author": "Chairman HARRIOT",
+      "rating": "Amber",
+      "recorded": "May 19, 2027 at 4:30pm",
+      "occurred": "May 19, 2027 at 3:45pm",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "CHI has received 31 complaints about the Rotating Presidency.\n\nOn Monday, the President (English) decreed that all reports be written in iambic pentameter. On Tuesday, the President (Maths) decreed that all reports be typeset in LaTeX. On Wednesday, the President (Science) overturned both decrees, in a memo with 14 spelling errors, and ordered all reports to include a hypothesis. Today's President (Art) has decreed that reports are “a construct.”\n\nMembers are now writing reports in LaTeX, in iambic pentameter, with a hypothesis, and with no idea whether reports exist. Under clause 22.6 this is unreasonable workload.\n\nAlso, the Federal Cupboard has run out of glue. CHI understands the Art department has it. All of it.\n\nRecorded against Harriet, who has emailed every President every night to ask which decree applies to her assignment, and has received seven different answers."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Tim LOANIN",
+          "text": "TLO wishes to confirm, for the record, that the LaTeX decree was correct, just, and beautiful, and that its overturning by a memo containing the word “definately” is a dark day for the Federation.",
+          "time": "May 19, 2027 at 4:41pm"
+        },
+        {
+          "author": "Juniper WILDE",
+          "text": "The glue is being used. It's in a piece. The piece is called “Unity.” It's very sticky.",
+          "time": "May 19, 2027 at 4:45pm"
+        }
+      ]
+    },
+    {
+      "id": "420091",
+      "student": "Tyson WEXLER",
+      "template": "Late to Class",
+      "category": "Attendance",
+      "author": "Shreya VENKAT",
+      "points": -1,
+      "rating": "Grey",
+      "recorded": "May 20, 2027 at 12:40pm",
+      "occurred": "May 20, 2027 at 11:23am",
+      "involved": [
+        "09E"
+      ],
+      "fields": [
+        {
+          "label": "Minutes Late",
+          "value": "38"
+        },
+        {
+          "label": "Comment",
+          "value": "The hole of 09E arrived 38 minuets late to there Federated Science lesson. When asked, Tyson stated that Ms Wilde had “federally requistioned” them for Art. Ms Wilde says she did'nt. Art says they where with Humanities. Humanities says they where in Languages. Languages made them tea, wich I beleive is true, because Tyson smelled of jasmine.\n\nMy hypothisis is that the students are exploiting a gap in the Federal timetable. My null hypothisis is that everyone is lying. I have tested both and I can not reject either. I have recorded the result to three significant figures."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Mavis FLOX",
+          "text": "Ran the numbers. Since the Federation started, students have been “somewhere else” for 21% of lessons. Shreya, your instincts are right. Your spelling is not, but your instincts are.",
+          "time": "May 20, 2027 at 1:10pm"
+        },
+        {
+          "author": "Shreya VENKAT",
+          "text": "Thankyou Mavis. I'll take that as a compliment, definately.",
+          "time": "May 20, 2027 at 1:14pm"
+        }
+      ]
+    },
+    {
+      "id": "420098",
+      "student": "Ethan GALLOWAY",
+      "template": "General Confiscation Observation",
+      "category": "Confiscation",
+      "author": "Mavis FLOX",
+      "rating": "Amber",
+      "recorded": "May 21, 2027 at 1:30pm",
+      "occurred": "May 21, 2027 at 12:45pm",
+      "involved": [
+        "Kobe ANTONIADIS",
+        "Leo MARINOS"
+      ],
+      "fields": [
+        {
+          "label": "Item Confiscated",
+          "value": "226x “Federal Passports” ($4 each), 1x rubber stamp, 1x ink pad (Art department's)"
+        },
+        {
+          "label": "Comment",
+          "value": "Ethan is back in business. This time it's “Federal Passports,” which allow the holder to move freely between learning areas “under the Federation's open-borders policy.” The passports were printed by Leo's cousin, who Leo says “can get you anything,” and stamped by Kobe between haircuts.\n\nThe data: passport holders attended 0 complete lessons this week. Their average location, according to roll marks, was “in transit.”\n\nEthan argued that the passports are “consistent with Brotherhood and Unity.” MFL argued that they're consistent with wagging. MFL won."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Jane STOOEY",
+          "text": "Can I get one of these? I keep ending up in Science.",
+          "time": "May 21, 2027 at 2:20pm"
+        }
+      ]
+    },
+    {
+      "id": "420105",
+      "student": "Ollie FENWICK",
+      "template": "S1-S4 Behaviour Record",
+      "category": "Attitude/Behaviour",
+      "author": "Juniper WILDE",
+      "points": -1,
+      "rating": "Amber",
+      "recorded": "May 21, 2027 at 3:45pm",
+      "occurred": "May 21, 2027 at 2:00pm",
+      "involved": [
+        "Marcus DIAZ-LUNG",
+        "08A"
+      ],
+      "fields": [
+        {
+          "label": "Level of Support Provided",
+          "value": "Support 1 - Verbal Warning\nSupport 2 - Coconstructed Plan"
+        },
+        {
+          "label": "Describe the behaviour",
+          "value": "Briefly describe the behaviour and teacher intervention that led to each support level being offered.",
+          "inline": true
+        },
+        {
+          "label": "S1",
+          "value": "Picture this: a desk turned on its side, a mop handle, and the most beautiful flag I have seen in eleven years of teaching. Hand-printed linocut, three colours, a whoopee cushion rampant on a field of blue. Ollie and Marcus have declared the back two rows of 08A an independent nation: “The People's Republic of Back Row.” They have a national anthem (it's a fart noise, in 4/4). Verbal warning for secession."
+        },
+        {
+          "label": "S2",
+          "value": "We co-constructed a plan. The Republic may keep its flag, because it would be a crime against printmaking not to, but must rejoin the class for assessment. Ollie negotiated a seat at the front for “diplomatic purposes.” JWI has given them an S2 for secession and an A for the linocut. These two things can both be true. That is what art is."
+        },
+        {
+          "label": "Reflective Detention (S3)",
+          "value": "No",
+          "note": "(In the case of S3, a reflective detention should be issued by the classroom teacher. Tick the box to indicate that the detention has occurred.)"
+        },
+        {
+          "label": "Parental Contact (S3)",
+          "value": "No",
+          "note": "(In the case of S3, parental contact should be made by the classroom teacher. Tick the box to indicate that parental contact has been made. )"
+        }
+      ],
+      "comments": [
+        {
+          "author": "Craig MICHAELSON",
+          "text": "Can confirm the anthem. CMI heard it from the oval. Strong rhythm section.",
+          "time": "May 21, 2027 at 4:00pm"
+        }
+      ]
+    },
+    {
+      "id": "420117",
+      "student": "Saffron OKEKE",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Neville FOTHERGILL",
+      "rating": "Red",
+      "recorded": "May 24, 2027 at 9:15am",
+      "occurred": "May 24, 2027 at 8:30am",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "Serious breech of OH&S in the Federal Cupboard. Science Wing declares independance."
+        },
+        {
+          "label": "Details",
+          "value": "At 8:30am NFO went to the Federal Cupboard to retreive the Bunsen burners for a Year 10 combustion practical. All 24 Bunsen burners had been incorperated into a sculpture by the Art departmant, titled “Flame of Unity.” Saffron says it is a commentary on colaboration. It is also connected to the gas.\n\nThis is a sereous breech of OH&S, and frankly of stoichiometry. Science has given its heart and its glasware to this Federation, and recieved nothing but glitter in its fume cupboards.\n\nTherefore, effective immediatly, the Science Wing (Labs 1–6, the prep room, and the good fridge) declares itself the independant Sovereign Republic of Labs. We are seeking formal recognision from the Principle."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Greg TZIPOPOLOUS",
+          "text": "Not recognised. Turn the gas off.",
+          "time": "May 24, 2027 at 9:18am"
+        },
+        {
+          "author": "Shreya VENKAT",
+          "text": "We recognise ourselfs.",
+          "time": "May 24, 2027 at 9:19am"
+        },
+        {
+          "author": "Juniper WILDE",
+          "text": "The gas is part of the piece, Greg.",
+          "time": "May 24, 2027 at 9:20am"
+        },
+        {
+          "author": "Greg TZIPOPOLOUS",
+          "text": "Turn the piece off.",
+          "time": "May 24, 2027 at 9:20am"
+        },
+        {
+          "author": "Jane STOOEY",
+          "text": "Lovely to see the Year 7s enjoying the athletics carnival!",
+          "time": "May 24, 2027 at 9:51am"
+        }
+      ]
+    },
+    {
+      "id": "420124",
+      "student": "Zara KHOURY",
+      "template": "Communication Log",
+      "category": "Parent Contact",
+      "author": "Greg TZIPOPOLOUS",
+      "rating": "Amber",
+      "recorded": "May 24, 2027 at 2:10pm",
+      "occurred": "May 24, 2027 at 1:30pm",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "Zara attended with a 41-page legal submission. Argument: under the Federation, no learning area may set homework without the agreement of all seven. The Federal Council has never met. Therefore all homework is void. Mother present, nodding.\n\nRegrettably correct."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Mavis FLOX",
+          "text": "Data: homework submission rate across the school has dropped from 81% to 3%. The 3% is Harriet.",
+          "time": "May 24, 2027 at 2:25pm"
+        }
+      ]
+    },
+    {
+      "id": "420131",
+      "student": "Jasper KOWALCZYK",
+      "template": "S1-S4 Behaviour Record",
+      "category": "Attitude/Behaviour",
+      "author": "Craig MICHAELSON",
+      "points": -1,
+      "rating": "Grey",
+      "recorded": "May 25, 2027 at 1:20pm",
+      "occurred": "May 25, 2027 at 12:50pm",
+      "fields": [
+        {
+          "label": "Level of Support Provided",
+          "value": "Support 1 - Verbal Warning"
+        },
+        {
+          "label": "Describe the behaviour",
+          "value": "Briefly describe the behaviour and teacher intervention that led to each support level being offered.",
+          "inline": true
+        },
+        {
+          "label": "S1",
+          "value": "With Science gone independent and the Art cupboard “a war zone,” CMI made a big play and annexed the oval, the gym and the library as a PE buffer zone. Jasper, who captains the debating team, challenged the annexation at lunch in front of 40 students. He argued that PE has no claim to the library, historically, culturally or athletically. CMI argued that reading is a sport for your eyes. Jasper won 40 votes to 1. The 1 was CMI. Verbal warning for being correct in a disrespectful tone. CMI has withdrawn from the library. CMI is keeping the oval. That's non-negotiable. That's home ground."
+        },
+        {
+          "label": "Reflective Detention (S3)",
+          "value": "No",
+          "note": "(In the case of S3, a reflective detention should be issued by the classroom teacher. Tick the box to indicate that the detention has occurred.)"
+        },
+        {
+          "label": "Parental Contact (S3)",
+          "value": "No",
+          "note": "(In the case of S3, parental contact should be made by the classroom teacher. Tick the box to indicate that parental contact has been made. )"
+        }
+      ]
+    },
+    {
+      "id": "420138",
+      "student": "Hugo PEMBERTON",
+      "template": "General Academic Observation",
+      "category": "Academic",
+      "author": "Tim LOANIN",
+      "rating": "Amber",
+      "recorded": "May 26, 2027 at 3:20pm",
+      "occurred": "May 26, 2027 at 3:15pm",
+      "fields": [
+        {
+          "label": "Comment",
+          "value": "The Mathematics Learning Area hereby declares itself Non-Aligned, and requests that this declaration be entered into the permanent record of the Federation, or of whatever succeeds it.\n\nThe undersigned notes, for the information of all parties, that with seven (7) learning areas there exist twenty-one (21) possible bilateral alliances, being 7 choose 2. As at 3:15 PM today, nineteen (19) of these alliances have collapsed. The remaining two (2) are Languages–Everyone (Languages being, by unanimous agreement, too kind to fight) and Humanities–Everyone (Humanities being neutral and in possession of scones).\n\nHugo PEMBERTON independently verified this calculation and drew the alliance network as a graph. It is a beautiful graph. It is also a crime scene.\n\nTLO further notes that Mathematics' sole remaining federal resource is one (1) protractor, which he has named Tito."
+        }
+      ],
+      "comments": [
+        {
+          "author": "John SONG",
+          "text": "1998 lasted until Week 4. We are in Week 3. For the record.",
+          "time": "May 26, 2027 at 3:30pm"
+        }
+      ]
+    },
+    {
+      "id": "420142",
+      "student": "Jasper KOWALCZYK",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Rupert ASHCROFT",
+      "rating": "Green",
+      "recorded": "May 26, 2027 at 5:30pm",
+      "occurred": "May 26, 2027 at 3:30pm",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "Humanities declares neutrality and offers to host peace talks in H2. Scones provided."
+        },
+        {
+          "label": "Details",
+          "value": "In light of the collapse of nineteen alliances (see TLO, #420138), the Humanities Learning Area declares itself neutral, in the manner of Switzerland.\n\nSwitzerland, I should explain (and I did explain, to 10A, for forty minutes, and they were riveted), began in 1291 as a defensive pact between three cantons: Uri, Schwyz and Unterwalden. It grew into a confederation precisely because its members did not try to merge into one thing. They kept their own languages, their own laws and in some cases their own cheese, and agreed to cooperate only on what mattered. There may be a lesson here. There is always a lesson here. That is what Humanities is.\n\nPeace talks will be held in H2 on Monday at lunch. All learning areas are invited. Delegates should bring a written position and one (1) plate to share. Jasper has asked to chair. He will not be chairing."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Jane STOOEY",
+          "text": "Is this the PD?",
+          "time": "May 27, 2027 at 8:15am"
+        }
+      ]
+    },
+    {
+      "id": "420150",
+      "student": "Rosie FAIRWEATHER",
+      "template": "General Wellbeing Observation",
+      "category": "Wellbeing",
+      "author": "Lin ZHOU",
+      "rating": "Grey",
+      "recorded": "May 27, 2027 at 4:15pm",
+      "occurred": "May 27, 2027 at 1:00pm",
+      "fields": [
+        {
+          "label": "Comment",
+          "value": "LZH did a wellbeing round of the whole school today, because everyone seems very tired and very cross.\n\n– The Science teachers have been sleeping in Lab 3 so that Art can't “annex” it overnight. LZH brought them congee and a blanket. Neville said “thank you” and spelled it out, wrong, in Bunsen-burner soot on the bench.\n– Art has not left the Federal Cupboard in two days. LZH brought them noodles. Juniper made LZH a crown out of the noodle box.\n– CMI is guarding the oval. LZH brought him an orange. He said it was “the best tactical support he's had all season.”\n– JST was in the staffroom, looking for the staffroom. LZH sat with her for a while.\n\nRosie has been sleeping in the Mandarin room for three days because it is “neutral ground” and “the only room where nobody's yelling.” LZH has let her stay and has put a pillow under her head. LZH is going to call her mum, gently, and LZH would like everyone to please be kinder to each other. 谢谢 (thank you)."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Eleni PAPADAKIS",
+          "text": "EPA has been doing the same for the other wing. Between us, Languages has fed the entire school this week. We are fine. We are a little tired. Please come to the peace talks.",
+          "time": "May 27, 2027 at 4:30pm"
+        }
+      ]
+    },
+    {
+      "id": "420156",
+      "student": "Dimitri LOUKAS",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Slant RIDER",
+      "rating": "Amber",
+      "recorded": "May 28, 2027 at 9:05am",
+      "occurred": "May 28, 2027 at 8:40am",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "Dimitri reports another dream. Given last time, SRI is taking this seriously."
+        },
+        {
+          "label": "Details",
+          "value": "Dimitri dreamt that the man who “gave the teachers the bad homework” (he means the PD) was standing in the gym, laughing, with a moustache “like a broom, but a fancy broom.” In the dream the man pulled off his name badge and underneath it there was another name badge. Dimitri couldn't read the second badge because “it was in Ancient Greek, or maybe Mandarin, or maybe just bad handwriting.”\n\nSRI gave him a jelly snake and went straight to Mavis's office."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Mavis FLOX",
+          "text": "Pulling the PD sign-in sheet and the presenter's invoice now. Alex, can you look up this Federated Learning Institute?",
+          "time": "May 28, 2027 at 9:12am"
+        },
+        {
+          "author": "Alex ANTINIDIS",
+          "text": "On it. Ticket #5120.",
+          "time": "May 28, 2027 at 9:13am"
+        }
+      ]
+    },
+    {
+      "id": "420160",
+      "student": "Dimitri LOUKAS",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Alex ANTINIDIS",
+      "rating": "Red",
+      "level": "Level 3: Admin",
+      "recorded": "May 28, 2027 at 11:40am",
+      "occurred": "May 28, 2027 at 11:00am",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "Ticket #5120. Resolved. Not in a good way."
+        },
+        {
+          "label": "Details",
+          "value": "The Federated Learning Institute's website was registered five weeks ago. Registrant: “J. McKiffon.”\n\nThe new shared Federal Timetable (the one that rotates the Presidency and puts every class in two places at once) has one admin account: JMcKiffon_EDU_KILLER. Same as T5.\n\nThe presenter's invoice was paid to the same bank account that bought 41,000 livestream bots in February.\n\n“Dr J. McKendrick” is McKiffon. In a different moustache. Same broom.\n\nAlso, Jane: I found Lost Property. It's in the photocopier room. The sticky note is gone again."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Greg TZIPOPOLOUS",
+          "text": "Federal Council. Gym. Monday. Everyone.",
+          "time": "May 28, 2027 at 11:45am"
+        },
+        {
+          "author": "Jane STOOEY",
+          "text": "Oh, the photocopier room! I've been looking for that since February.",
+          "time": "May 28, 2027 at 12:30pm"
+        }
+      ]
+    },
+    {
+      "id": "420172",
+      "student": "Harriet NG",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Mavis FLOX",
+      "rating": "Red",
+      "recorded": "May 31, 2027 at 4:30pm",
+      "occurred": "May 31, 2027 at 1:00pm",
+      "involved": [
+        "Zara KHOURY",
+        "Anastasia GRIGORIOU",
+        "Jasper KOWALCZYK",
+        "Rosie FAIRWEATHER"
+      ],
+      "witnesses": [
+        "Neville FOTHERGILL",
+        "Juniper WILDE",
+        "Rupert ASHCROFT",
+        "Eleni PAPADAKIS",
+        "Lin ZHOU",
+        "Jane STOOEY"
+      ],
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "The Federal Council met. It went about as well as you'd expect, and then a lot better."
+        },
+        {
+          "label": "Details",
+          "value": "1:00 PM, the gym. All seven learning areas, plus Jane, who came for the photocopier.\n\nScience opened by tabling a peace treaty. Because of a spelling error in clause 3, the treaty formally ceded the entire Science Wing to Art “in perpituity.” Art signed it immediately, in glitter.\n\nLanguages translated the treaty into Ancient Greek (EPA) and Mandarin (LZH) so that everyone could feel included. The two translations disagreed. In Greek, Art got the Science Wing. In Mandarin, everyone got dumplings. The room preferred the Mandarin.\n\nHumanities then gave twenty minutes of historical context. It was the best twenty minutes of the meeting, and nobody wants to admit how much they enjoyed it.\n\nMaths, being Non-Aligned, abstained and then corrected everyone's vote count.\n\nPE tried to annex the meeting.\n\nThen Jane, looking for the photocopier, walked to the front, opened a box she'd brought from Lost Property and said, “Does anyone know whose this is?” and held up the sticky note. “Back soon. J. McK.” The whole gym went quiet.\n\nMFL put the numbers on the projector. Since Yugoslavisation: 19 collapsed alliances, 3% homework, 21% of students “in transit,” 7 learning areas fighting each other, and 0 of them teaching. That's not a strategy. That's a distraction. McKiffon didn't need to mind-control the kids this time. He just got the teachers too busy fighting each other to teach them.\n\nSo we voted (Maths counted). We're dissolving the Federation. Every learning area goes back to running its own subject, its own way, because that's what each one's good at. But we're keeping three things:\n1. One co-taught lesson a term, by choice, not by decree. (Science + Art have already booked theirs. It's another volcano.)\n2. Friday lunch together in the staffroom. Languages is cooking.\n3. Humanities is in charge of the scones, permanently.\n\nThe Flame of Unity has been turned off. The gas has been turned off. Greg checked twice."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Greg TZIPOPOLOUS",
+          "text": "Federation dissolved. Well done.",
+          "time": "May 31, 2027 at 4:35pm"
+        },
+        {
+          "author": "Neville FOTHERGILL",
+          "text": "For the record, the treaty error was a typo and Science would like the Science Wing back.",
+          "time": "May 31, 2027 at 4:40pm"
+        },
+        {
+          "author": "Juniper WILDE",
+          "text": "You can have it back. We've already painted it. It's yellow now. You'll love it.",
+          "time": "May 31, 2027 at 4:41pm"
+        },
+        {
+          "author": "Chairman HARRIOT",
+          "text": "CHI notes that Friday lunch is a meal break under clause 9 and may not include meetings. CHI will be attending.",
+          "time": "May 31, 2027 at 4:50pm"
+        }
+      ]
+    },
+    {
+      "id": "420178",
+      "student": "Rosie FAIRWEATHER",
+      "template": "HRRRT Points",
+      "category": "Student Achievement",
+      "author": "Mavis FLOX",
+      "points": 2,
+      "rating": "Green",
+      "recorded": "Jun 1, 2027 at 9:10am",
+      "occurred": "Jun 1, 2027 at 8:50am",
+      "fields": [
+        {
+          "label": "Value",
+          "value": "Resilience"
+        },
+        {
+          "label": "Comment",
+          "value": "Rosie slept through the entire Yugoslavisation period, including the Federal Council, in the Mandarin room. The data shows that her learning was the least disrupted of any student in the school. Mostly because it didn't change. But consistency is consistency, and I'm rewarding it."
+        }
+      ]
+    },
+    {
+      "id": "420183",
+      "student": "Fletcher BOYD",
+      "template": "S1-S4 Behaviour Record",
+      "category": "Attitude/Behaviour",
+      "author": "Mick NORLIN",
+      "points": -1,
+      "rating": "Grey",
+      "recorded": "Jun 2, 2027 at 2:30pm",
+      "occurred": "Jun 2, 2027 at 1:15pm",
+      "fields": [
+        {
+          "label": "Level of Support Provided",
+          "value": "Support 1 - Verbal Warning"
+        },
+        {
+          "label": "Describe the behaviour",
+          "value": "Briefly describe the behaviour and teacher intervention that led to each support level being offered.",
+          "inline": true
+        },
+        {
+          "label": "S1",
+          "value": "Fletcher handed in his group assignment with the names of the group listed as “The Federation.” When MNO asked who exactly did the work, Fletcher said, “We all did. Brotherhood and Unity.” MNO looked into it. Nobody did. Fletcher wrote the title. The Federation had apparently voted him lead author, and it's only now been dissolved, so he argues that the group's work has been “passed down to him as the successor state.” Verbal warning. MNO did give a mark for the title. It was a good title."
+        },
+        {
+          "label": "Reflective Detention (S3)",
+          "value": "No",
+          "note": "(In the case of S3, a reflective detention should be issued by the classroom teacher. Tick the box to indicate that the detention has occurred.)"
+        },
+        {
+          "label": "Parental Contact (S3)",
+          "value": "No",
+          "note": "(In the case of S3, parental contact should be made by the classroom teacher. Tick the box to indicate that parental contact has been made. )"
+        }
+      ]
+    },
+    {
+      "id": "420190",
+      "student": "Zara KHOURY",
+      "template": "Communication Log",
+      "category": "Staff",
+      "author": "Greg TZIPOPOLOUS",
+      "rating": "Grey",
+      "recorded": "Jun 4, 2027 at 3:45pm",
+      "occurred": "Jun 4, 2027 at 3:30pm",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "JST has booked a PD for Term 3: “Balkanisation: Why Separate Is Stronger.” Presenter: Dr J. McKiffonovich. Cancelled."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Jane STOOEY",
+          "text": "Which room is the PD in?",
+          "time": "Jun 4, 2027 at 3:52pm"
+        }
+      ]
+    }
+  ]
+}
