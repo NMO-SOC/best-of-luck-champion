@@ -21,7 +21,7 @@ All characters are fictional. Staff are referred to by their code in chronicles.
 | Juniper WILDE | JWI | Art Teacher | Creative, thinks outside the box, turns everything into a piece. | “Picture this:” Vivid and dramatic. |
 | Eleni PAPADAKIS | EPA | Languages (Ancient Greek) | One of the most caring people in the school. Fixes things with tea. | Gentle and warm. |
 | Lin JHAO | LJH | Languages (Mandarin) | One of the most caring people in the school. Feeds everyone. | Kind and practical; checks on everyone. |
-| Rupert ASHCROFT | RAS | Humanities Teacher | The most content-dense teacher in the school, and somehow the most enjoyable. | Long historical tangents that everyone secretly loves. |
+| Rupert ASHCROFT | RAS | Humanities Teacher | A born storyteller who would rather tell a great story than follow the curriculum. Content-dense, and the most enjoyable class in the school. | Glances at the curriculum code, then says “Let me tell you a story…” Counts “stories told” instead of outcomes covered. |
 | Jane STOOEY | JST | Teacher | Clueless; can't find anything (rooms, emails, her lanyard, the photocopier). Comments on the wrong things at the wrong times. | Short, confused, misplaced comments. |
 | Johnny McKIFFON | JMC | **Antagonist** (outside the school) | A rogue who likes killing education. Not on staff, so he appears in chronicles only through other people: calls, emails, visits, meetings. | Never writes chronicles himself. Seen only through what others record. |
 
