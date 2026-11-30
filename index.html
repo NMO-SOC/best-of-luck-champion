@@ -19,6 +19,15 @@
   .tabs a.on { background: #1a6fc9; color: #fff; border-color: #1a6fc9; }
   h2 { font-weight: 600; font-size: 1.2rem; color: #333; margin: 0 0 4px; }
   a.book { color: #1a6fc9; text-decoration: none; }
+  .tt { margin: 0 0 18px; } .tt summary { cursor: pointer; font-weight: 600; color: #555; margin-bottom: 8px; }
+  .tt-grid { display: grid; grid-template-columns: repeat(5, minmax(120px, 1fr)); border: 1px solid #ddd; overflow-x: auto; background: #fff; }
+  .tt-day { border-left: 1px solid #e3e3e3; } .tt-day:first-child { border-left: 0; }
+  .tt-head { text-align: right; padding: 8px 10px; color: #9ab; font-size: 1.05rem; border-bottom: 3px solid #dfe8f1; }
+  .tt-body { position: relative; height: 525px; background: repeating-linear-gradient(#fff 0 32px, #f1f1f1 32px 33px); }
+  .tt-ev { position: absolute; left: 3px; right: 3px; overflow: hidden; font-size: .72rem; font-weight: 600; line-height: 1.25; padding: 2px 4px; border-radius: 2px; }
+  .tt-class { background: repeating-linear-gradient(45deg, #c33 0 4px, #fff 4px 8px, #3c63b5 8px 12px) left / 5px 100% no-repeat, #dce6f4; border: 1px solid #3c63b5; color: #2a4fa0; padding-left: 9px; }
+  .tt-duty { background: #ecdcf3; border: 1px solid #6a4fa8; color: #3f3a8a; }
+  .tt-meet { background: #cff7c9; border: 1px solid #2f7d2f; border-left: 5px solid #1d5e1d; color: #1d4f9c; }
   .disclaimer { font-size: .8rem; color: #777; font-style: italic; margin: 0 0 14px; }
   .range { color: #666; font-size: .9rem; margin-bottom: 18px; }
   .student { display: flex; align-items: center; gap: 12px; margin: 28px 0 10px; color: #1a6fc9; font-weight: 600; font-size: 1.05rem; }
@@ -63,6 +72,7 @@
   <div class="range" id="range"></div>
   <div id="feed"></div>
 </main>
+<script src="timetable.js"></script>
 <script>
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const initials = n => n.split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
@@ -123,7 +133,7 @@ Promise.all(books.map(i => fetch(STORIES[i].file, { cache: "no-store" }).then(r 
   const p = Q.get('p');
   const mentions = e => { const t = JSON.stringify(e); return t.includes(p) || new RegExp('\\b' + (CODES[p] || p.split(' ')[0]) + '\\b').test(t); };
   const list = p ? d.entries.filter(e => people(e).includes(p) || mentions(e)) : d.entries;
-  document.getElementById('feed').innerHTML = (p ? `<div class="profile">${av(p)}<div><div class="pname">${esc(p)}</div><div class="pcount">${list.length} linked chronicle${list.length === 1 ? '' : 's'} &middot; <a href="?${here.slice(0, -1)}">Show all</a></div></div></div>` : '') + list.map(card).join('');
+  document.getElementById('feed').innerHTML = (p ? `<div class="profile">${av(p)}<div><div class="pname">${esc(p)}</div><div class="pcount">${list.length} linked chronicle${list.length === 1 ? '' : 's'} &middot; <a href="?${here.slice(0, -1)}">Show all</a></div></div></div>` + ttHTML(p) : '') + list.map(card).join('');
   if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
 });
 </script>
