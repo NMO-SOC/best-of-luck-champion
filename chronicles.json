@@ -2,21 +2,74 @@
   "range": "01/01/2027 - 31/12/2027",
   "entries": [
     {
+      "id": "410098",
+      "student": "Bailey THORNE",
+      "template": "Communication Log",
+      "category": "Staff",
+      "author": "Chairman HARRIOT",
+      "rating": "Amber",
+      "recorded": "Feb 5, 2027 at 4:15pm",
+      "occurred": "Feb 5, 2027 at 3:45pm",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "CHA has finished the 2027 Member Fatigue Survey (n = 61).\n\nMembers sleep an average of 5.2 hours a night. 74% have fallen asleep in a meeting this year. 12% have fallen asleep in a meeting they were running.\n\nCHA is therefore lodging a claim under clause 31 of the Agreement for a Mandatory Rest Period: 20 minutes, every day, from 1:15 to 1:35 PM, for every member, lying down.\n\nThis entry is recorded against Bailey THORNE because he is the only person at the school who already does this, and CHA considers him the pilot program."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Giorgios TZIPOPOLOUS",
+          "text": "No.",
+          "time": "Feb 5, 2027 at 4:20pm"
+        }
+      ]
+    },
+    {
       "id": "410112",
       "student": "Bailey THORNE",
       "template": "HRRRT Points",
       "category": "Student Achievement",
       "author": "Tim LOANIN",
       "points": 2,
-      "rating": "Grey",
+      "rating": "Green",
       "recorded": "Feb 9, 2027 at 11:02am",
       "occurred": "Feb 9, 2027 at 10:40am",
       "fields": [
-        { "label": "Value", "value": "Responsibility" },
-        { "label": "Comment", "value": "Bailey submitted his Methods homework a full week early during Period 2 in T5. TLO checked it twice. It is correct. TLO checked it a third time to be sure. It is still correct." }
+        {
+          "label": "Value",
+          "value": "Responsibility"
+        },
+        {
+          "label": "Comment",
+          "value": "Bailey submitted his Methods homework a full week early during Period 2 in T5. TLO checked it twice. It is correct. TLO checked it a third time to be sure. It is still correct."
+        }
       ],
       "comments": [
-        { "author": "Mavis FLOX", "text": "For context, this is Bailey's first on-time submission since Term 3, 2025. Before today his on-time rate for 2026 was 0.0%. I am thrilled. I am also a bit suspicious.", "time": "Feb 9, 2027 at 12:15pm" }
+        {
+          "author": "Mavis FLOX",
+          "text": "For context, this is Bailey's first on-time submission since Term 3, 2025. Before today his on-time rate for 2026 was 0.0%. I am thrilled. I am also a bit suspicious.",
+          "time": "Feb 9, 2027 at 12:15pm"
+        }
+      ]
+    },
+    {
+      "id": "410139",
+      "student": "Hugo PEMBERTON",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Len REDOUGH",
+      "rating": "Grey",
+      "recorded": "Feb 10, 2027 at 7:45am",
+      "occurred": "Feb 10, 2027 at 7:20am",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "Unusual movement seen in T5 before school."
+        },
+        {
+          "label": "Details",
+          "value": "1. 7:20 AM: LRE was walking past T5 to the pool and saw TLO alone in the room, facing the computer.\n2. TLO was swinging both arms side to side across his body, very fast, while his hips moved the opposite way.\n3. LRE timed it at 96 beats per minute. It lasted 4 minutes.\n4. TLO then threw both hands up in an L shape and stamped his feet.\n5. When LRE knocked, TLO said he was “calibrating the projector.”\n\nHugo arrived early, saw this through the window, and said “No way, that's clean.” LRE doesn't know what this means. Recording it in case it's important."
+        }
       ]
     },
     {
@@ -29,16 +82,68 @@
       "rating": "Amber",
       "recorded": "Feb 10, 2027 at 2:31pm",
       "occurred": "Feb 10, 2027 at 1:50pm",
-      "involved": ["Marcus DIAZ-LUNG"],
+      "involved": [
+        "Marcus DIAZ-LUNG"
+      ],
       "fields": [
-        { "label": "Level of Support Provided", "value": "Support 1 - Verbal Warning" },
-        { "label": "Describe the behaviour", "value": "Briefly describe the behaviour and teacher intervention that led to each support level being offered.", "inline": true },
-        { "label": "S1", "value": "CMI was covering 08A in T5. Ollie and Marcus sat in the front row, faced the computer and did absolutely nothing for 50 minutes. No talking, no whoopee cushion, nothing. CMI has coached these two for two years and knows a set play when he sees one. They are clearly running a long game. CMI gave a verbal warning for “suspicious stillness.” Neither boy blinked." },
-        { "label": "Reflective Detention (S3)", "value": "No", "note": "(In the case of S3, a reflective detention should be issued by the classroom teacher. Tick the box to indicate that the detention has occurred.)" },
-        { "label": "Parental Contact (S3)", "value": "No", "note": "(In the case of S3, parental contact should be made by the classroom teacher. Tick the box to indicate that parental contact has been made. )" }
+        {
+          "label": "Level of Support Provided",
+          "value": "Support 1 - Verbal Warning"
+        },
+        {
+          "label": "Describe the behaviour",
+          "value": "Briefly describe the behaviour and teacher intervention that led to each support level being offered.",
+          "inline": true
+        },
+        {
+          "label": "S1",
+          "value": "CMI was covering 08A in T5. Ollie and Marcus sat in the front row, faced the computer and did absolutely nothing for 50 minutes. No talking, no whoopee cushion, nothing. CMI has coached these two for two years and knows a set play when he sees one. They are clearly running a long game. CMI gave a verbal warning for “suspicious stillness.” Neither boy blinked."
+        },
+        {
+          "label": "Reflective Detention (S3)",
+          "value": "No",
+          "note": "(In the case of S3, a reflective detention should be issued by the classroom teacher. Tick the box to indicate that the detention has occurred.)"
+        },
+        {
+          "label": "Parental Contact (S3)",
+          "value": "No",
+          "note": "(In the case of S3, parental contact should be made by the classroom teacher. Tick the box to indicate that parental contact has been made. )"
+        }
       ],
       "comments": [
-        { "author": "Craig MICHAELSON", "text": "CMI checked under every chair for whoopee cushions. Found none. That's exactly what they want me to think.", "time": "Feb 10, 2027 at 2:40pm" }
+        {
+          "author": "Craig MICHAELSON",
+          "text": "CMI checked under every chair for whoopee cushions. Found none. That's exactly what they want me to think.",
+          "time": "Feb 10, 2027 at 2:40pm"
+        }
+      ]
+    },
+    {
+      "id": "410151",
+      "student": "Bailey THORNE",
+      "template": "Communication Log",
+      "category": "Staff",
+      "author": "Chairman HARRIOT",
+      "rating": "Amber",
+      "recorded": "Feb 10, 2027 at 4:05pm",
+      "occurred": "Feb 10, 2027 at 3:30pm",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "Update on the Mandatory Rest Period claim.\n\nCHA met with GTA for 40 minutes. GTA fell asleep at minute 31. CHA did not wake him, out of respect for the process. When GTA woke up he agreed to a two-week trial, “provided it is never spoken of.”\n\nThe trial starts Monday. Members are reminded that napping is not optional. It's in the Agreement now."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Giorgios TZIPOPOLOUS",
+          "text": "I was resting my eyes.",
+          "time": "Feb 10, 2027 at 4:11pm"
+        },
+        {
+          "author": "Mavis FLOX",
+          "text": "Love it. I'll put together a dashboard for nap minutes per faculty. Maths is going to smash it.",
+          "time": "Feb 10, 2027 at 4:30pm"
+        }
       ]
     },
     {
@@ -51,11 +156,57 @@
       "recorded": "Feb 11, 2027 at 9:20am",
       "occurred": "Feb 11, 2027 at 8:45am",
       "fields": [
-        { "label": "Overview", "value": "Dimitri came to the Junior School office to report “a crime.”" },
-        { "label": "Details", "value": "Dimitri told SRI that a man with “a moustache like a broom” lives inside the computer in T5 and told the whole class to “stop learning immediately.” He said the man was wearing a Department lanyard and had “at least four teeth.” When asked, Dimitri confirmed this happened in a dream on Tuesday night. SRI thanked Dimitri, reminded him that dreams are not events, and gave him a jelly snake. SRI will follow up with his mum about sleep routines." }
+        {
+          "label": "Overview",
+          "value": "Dimitri came to the Junior School office to report “a crime.”"
+        },
+        {
+          "label": "Details",
+          "value": "Dimitri told SRI that a man with “a moustache like a broom” lives inside the computer in T5 and told the whole class to “stop learning immediately.” He said the man was wearing a Department lanyard and had “at least four teeth.” When asked, Dimitri confirmed this happened in a dream on Tuesday night. SRI thanked Dimitri, reminded him that dreams are not events, and gave him a jelly snake. SRI will follow up with his mum about sleep routines."
+        }
       ],
       "comments": [
-        { "author": "Slant RIDER", "text": "For the record, this is Dimitri's eleventh dream report this term. Previous reports include CMI being a seagull, and the canteen selling “hot water, but cold.”", "time": "Feb 11, 2027 at 9:24am" }
+        {
+          "author": "Slant RIDER",
+          "text": "For the record, this is Dimitri's eleventh dream report this term. Previous reports include CMI being a seagull, and the canteen selling “hot water, but cold.”",
+          "time": "Feb 11, 2027 at 9:24am"
+        }
+      ]
+    },
+    {
+      "id": "410176",
+      "student": "Priya VELLA",
+      "template": "S1-S4 Behaviour Record",
+      "category": "Attitude/Behaviour",
+      "author": "Mick NORLIN",
+      "points": -1,
+      "rating": "Grey",
+      "recorded": "Feb 11, 2027 at 12:40pm",
+      "occurred": "Feb 11, 2027 at 12:05pm",
+      "fields": [
+        {
+          "label": "Level of Support Provided",
+          "value": "Support 1 - Verbal Warning"
+        },
+        {
+          "label": "Describe the behaviour",
+          "value": "Briefly describe the behaviour and teacher intervention that led to each support level being offered.",
+          "inline": true
+        },
+        {
+          "label": "S1",
+          "value": "During a discussion of irony, Priya said, “Irony is Mr Loanin telling us to stop playing Fortnite when he's got the best Orange Justice in the eastern suburbs.” The class laughed for an unreasonable amount of time. When MNO asked what she meant, Priya said, “Ask him about 7:20.” Verbal warning for gossip. MNO is still thinking about the irony."
+        },
+        {
+          "label": "Reflective Detention (S3)",
+          "value": "No",
+          "note": "(In the case of S3, a reflective detention should be issued by the classroom teacher. Tick the box to indicate that the detention has occurred.)"
+        },
+        {
+          "label": "Parental Contact (S3)",
+          "value": "No",
+          "note": "(In the case of S3, parental contact should be made by the classroom teacher. Tick the box to indicate that parental contact has been made. )"
+        }
       ]
     },
     {
@@ -67,9 +218,14 @@
       "rating": "Grey",
       "recorded": "Feb 12, 2027 at 3:30pm",
       "occurred": "Feb 12, 2027 at 11:30am",
-      "involved": ["10A"],
+      "involved": [
+        "10A"
+      ],
       "fields": [
-        { "label": "Comment", "value": "In today's quiz in T5, 24 of the 25 students in 10A answered every question, including “Simplify 3x + 2x,” with the single word “McKiffon.” TLO's first thought was a new AI model. TLO has tested every model released this year and none of them is called McKiffon. TLO is impressed and also concerned. The only exception was Archie, who answered “5x” and wrote in the margin: “Sir, have you checked the computer?” TLO took this as a cheeky comment and moved on." }
+        {
+          "label": "Comment",
+          "value": "In today's quiz in T5, 24 of the 25 students in 10A answered every question, including “Simplify 3x + 2x,” with the single word “McKiffon.” TLO's first thought was a new AI model. TLO has tested every model released this year and none of them is called McKiffon. TLO is impressed and also concerned. The only exception was Archie, who answered “5x” and wrote in the margin: “Sir, have you checked the computer?” TLO took this as a cheeky comment and moved on."
+        }
       ]
     },
     {
@@ -82,10 +238,22 @@
       "recorded": "Feb 13, 2027 at 10:14am",
       "occurred": "Feb 13, 2027 at 10:02am",
       "fields": [
-        { "label": "Comment", "value": "Hugo says he can hear dial-up modem noises “in his teeth” after Period 1 in T5. He then recited pi to 400 places, which he says is normal, and then said “education is a scam” in a flat voice, which he says is not normal." },
-        { "label": "Sickbay Check-in Time", "value": "10:02 AM" },
-        { "label": "Sickbay Check-out Time", "value": "10:13 AM" },
-        { "label": "Treatment", "value": "Ice pack (applied to forehead), water, 11 minutes away from screens. Symptoms stopped at 10:09 AM. LRE timed it." }
+        {
+          "label": "Comment",
+          "value": "Hugo says he can hear dial-up modem noises “in his teeth” after Period 1 in T5. He then recited pi to 400 places, which he says is normal, and then said “education is a scam” in a flat voice, which he says is not normal."
+        },
+        {
+          "label": "Sickbay Check-in Time",
+          "value": "10:02 AM"
+        },
+        {
+          "label": "Sickbay Check-out Time",
+          "value": "10:13 AM"
+        },
+        {
+          "label": "Treatment",
+          "value": "Ice pack (applied to forehead), water, 11 minutes away from screens. Symptoms stopped at 10:09 AM. LRE timed it."
+        }
       ]
     },
     {
@@ -98,7 +266,116 @@
       "recorded": "Feb 15, 2027 at 1:05pm",
       "occurred": "Feb 15, 2027 at 12:50pm",
       "fields": [
-        { "label": "Comment", "value": "Since Monday, 14 students across Years 9–11 have arrived with an identical haircut: a power button symbol shaved into the back of the head. MNO traced them all back to Kobe's business in the Level 2 boys' toilets. Kobe was surprised. He says he has only ever done fades and has “no memory” of the power buttons, and his clippers are now showing a Wi-Fi symbol. MNO noted that a haircut is a kind of text, and this one seems to have been written by someone else. MNO confiscated the clippers." }
+        {
+          "label": "Comment",
+          "value": "Since Monday, 14 students across Years 9–11 have arrived with an identical haircut: a power button symbol shaved into the back of the head. MNO traced them all back to Kobe's business in the Level 2 boys' toilets. Kobe was surprised. He says he has only ever done fades and has “no memory” of the power buttons, and his clippers are now showing a Wi-Fi symbol. MNO noted that a haircut is a kind of text, and this one seems to have been written by someone else. MNO confiscated the clippers."
+        }
+      ]
+    },
+    {
+      "id": "410205",
+      "student": "Jaylen TUIPULOTU",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Len REDOUGH",
+      "rating": "Grey",
+      "recorded": "Feb 15, 2027 at 1:50pm",
+      "occurred": "Feb 15, 2027 at 1:15pm",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "Day 1 of the Mandatory Rest Period. LRE's logistics report."
+        },
+        {
+          "label": "Details",
+          "value": "1. The staffroom fits 11 staff lying flat. There are 61 staff.\n2. The remaining 50 used the library (14), the gym mats (22), the Art room drying racks (2, against advice) and their cars (12).\n3. Average time to fall asleep: 3 min 40 sec. JSO: 9 seconds.\n4. Jaylen noticed the gym was full of sleeping teachers and quietly put a blanket over each of them. LRE recommends HRRRT points.\n5. Nobody was supervising yard duty from 1:15 to 1:35. The yard was fine. LRE finds this concerning in a different way."
+        }
+      ],
+      "comments": [
+        {
+          "author": "John SONG",
+          "text": "For the record, there was a nap period in 1994. It was cancelled in 1995 when the Principal didn't wake up from it until 3:30 PM. JSO still has the roster.",
+          "time": "Feb 15, 2027 at 2:05pm"
+        }
+      ]
+    },
+    {
+      "id": "410207",
+      "student": "Jaylen TUIPULOTU",
+      "template": "HRRRT Points",
+      "category": "Student Achievement",
+      "author": "Len REDOUGH",
+      "points": 3,
+      "rating": "Green",
+      "recorded": "Feb 15, 2027 at 2:00pm",
+      "occurred": "Feb 15, 2027 at 1:20pm",
+      "fields": [
+        {
+          "label": "Value",
+          "value": "Respect"
+        },
+        {
+          "label": "Comment",
+          "value": "Jaylen tucked in 22 sleeping teachers on the gym mats during the Mandatory Rest Period without being asked. He also took off CMI's whistle so it wouldn't go off when CMI rolled over."
+        }
+      ]
+    },
+    {
+      "id": "410233",
+      "student": "Declan O'ROURKE",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Mavis FLOX",
+      "rating": "Amber",
+      "recorded": "Feb 15, 2027 at 3:40pm",
+      "occurred": "Feb 15, 2027 at 3:15pm",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "Declan came to report a teacher. Is TLO compromised?"
+        },
+        {
+          "label": "Details",
+          "value": "Declan told MFL that he has seen TLO in T5 before school on six of the last eight mornings, “dancing at the computer like he's possessed.” He showed MFL a spreadsheet of the dates. MFL was quietly impressed by the spreadsheet.\n\nMFL has cross-checked: TLO has the highest exposure to T5 of any staff member (14 periods a week plus, it now seems, unofficial mornings). If anyone on staff has been got at by the computer, the data says it's Tim.\n\nMFL will be keeping a friendly eye on him. Have not said anything to him. Have started saying “G'day Tim” in a very normal voice."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Len REDOUGH",
+          "text": "See #410139. The arm movements were consistent across observations, which suggests either mind control or practice.",
+          "time": "Feb 15, 2027 at 3:55pm"
+        }
+      ]
+    },
+    {
+      "id": "410245",
+      "student": "Saffron OKEKE",
+      "template": "Late to Class",
+      "category": "Attendance",
+      "author": "Chairman HARRIOT",
+      "points": -1,
+      "rating": "Grey",
+      "recorded": "Feb 16, 2027 at 2:40pm",
+      "occurred": "Feb 16, 2027 at 1:36pm",
+      "involved": [
+        "09B"
+      ],
+      "fields": [
+        {
+          "label": "Minutes Late",
+          "value": "0"
+        },
+        {
+          "label": "Comment",
+          "value": "CHA wants to record that 09B weren't late to PE. CMI was. CMI overslept the Mandatory Rest Period by 47 minutes, and 09B waited in the gym the whole time without a teacher. CHA has recorded this against a student because Compass won't let him record it against CMI. CHA supports CMI's right to rest completely."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Craig MICHAELSON",
+          "text": "Power nap was too powerful. That's on the nap, not me.",
+          "time": "Feb 16, 2027 at 2:52pm"
+        }
       ]
     },
     {
@@ -111,10 +388,17 @@
       "recorded": "Feb 16, 2027 at 4:45pm",
       "occurred": "Feb 16, 2027 at 3:30pm",
       "fields": [
-        { "label": "Overview", "value": "MFL called Tahlia's mum about her attendance, which has suddenly got weird.\n\nThe data: since 1 Feb Tahlia's overall attendance is 31%. Her attendance in T5 is 100%. She has missed every class in every other room, but she has not missed a single T5 period, including two T5 periods that weren't her classes. On Thursday she attended Year 7 Science in T5 and took notes.\n\nMum was surprised that Tahlia had been at school at all. She said Tahlia leaves each morning saying “the room is calling.” MFL said that's either a real commitment to learning or a red flag, and she'll be backing the red flag.\n\nMFL has run the numbers across the whole school. Attendance in every class timetabled in T5 is up 41%. Engagement surveys from those classes are down 88%. Every free-text response says “McKiffon.” MFL is on it." }
+        {
+          "label": "Overview",
+          "value": "MFL called Tahlia's mum about her attendance, which has suddenly got weird.\n\nThe data: since 1 Feb Tahlia's overall attendance is 31%. Her attendance in T5 is 100%. She has missed every class in every other room, but she has not missed a single T5 period, including two T5 periods that weren't her classes. On Thursday she attended Year 7 Science in T5 and took notes.\n\nMum was surprised that Tahlia had been at school at all. She said Tahlia leaves each morning saying “the room is calling.” MFL said that's either a real commitment to learning or a red flag, and she'll be backing the red flag.\n\nMFL has run the numbers across the whole school. Attendance in every class timetabled in T5 is up 41%. Engagement surveys from those classes are down 88%. Every free-text response says “McKiffon.” MFL is on it."
+        }
       ],
       "comments": [
-        { "author": "Giorgios TZIPOPOLOUS", "text": "Noted. Keep me posted.", "time": "Feb 16, 2027 at 4:52pm" }
+        {
+          "author": "Giorgios TZIPOPOLOUS",
+          "text": "Noted. Keep me posted.",
+          "time": "Feb 16, 2027 at 4:52pm"
+        }
       ]
     },
     {
@@ -127,14 +411,57 @@
       "rating": "Grey",
       "recorded": "Feb 17, 2027 at 12:10pm",
       "occurred": "Feb 17, 2027 at 11:23am",
-      "involved": ["09B"],
+      "involved": [
+        "09B"
+      ],
       "fields": [
-        { "label": "Minutes Late", "value": "23" },
-        { "label": "Comment", "value": "The whole of 09B arrived at PE 23 minutes late, coming straight from T5. When asked why, Saffron held up a painting she'd done in T5. It shows the T5 computer with a moustache like a broom. The paint isn't dry and she says she doesn't remember painting it. CMI thinks it's an excellent painting. CMI also thinks the class should do laps." }
+        {
+          "label": "Minutes Late",
+          "value": "23"
+        },
+        {
+          "label": "Comment",
+          "value": "The whole of 09B arrived at PE 23 minutes late, coming straight from T5. When asked why, Saffron held up a painting she'd done in T5. It shows the T5 computer with a moustache like a broom. The paint isn't dry and she says she doesn't remember painting it. CMI thinks it's an excellent painting. CMI also thinks the class should do laps."
+        }
       ],
       "comments": [
-        { "author": "Mavis FLOX", "text": "Craig, can you send me a photo of that painting? Moustache looking awfully familiar.", "time": "Feb 17, 2027 at 12:31pm" },
-        { "author": "Slant RIDER", "text": "Dimitri was right?!", "time": "Feb 17, 2027 at 12:40pm" }
+        {
+          "author": "Mavis FLOX",
+          "text": "Craig, can you send me a photo of that painting? Moustache looking awfully familiar.",
+          "time": "Feb 17, 2027 at 12:31pm"
+        },
+        {
+          "author": "Slant RIDER",
+          "text": "Dimitri was right?!",
+          "time": "Feb 17, 2027 at 12:40pm"
+        }
+      ]
+    },
+    {
+      "id": "410258",
+      "student": "Ethan GALLOWAY",
+      "template": "General Confiscation Observation",
+      "category": "Confiscation",
+      "author": "Craig MICHAELSON",
+      "rating": "Grey",
+      "recorded": "Feb 17, 2027 at 3:20pm",
+      "occurred": "Feb 17, 2027 at 1:00pm",
+      "fields": [
+        {
+          "label": "Item Confiscated",
+          "value": "37x tin foil hats, 1x price list"
+        },
+        {
+          "label": "Comment",
+          "value": "Ethan was selling “Anti-T5 Protection Hats” from his locker at $8 each, or $5 with a student ID. He had sold 112. CMI confiscated the stock. CMI then wore one for the rest of the day, just in case. CMI found the foil surprisingly breathable. Ethan has asked for a receipt for tax purposes."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Mavis FLOX",
+          "text": "Data point: kids wearing Ethan's hats were exactly as mind-controlled as kids who weren't. Ethan's product does not work. Ethan's profit margin, however, is incredible.",
+          "time": "Feb 19, 2027 at 9:00am"
+        }
       ]
     },
     {
@@ -147,8 +474,14 @@
       "recorded": "Feb 18, 2027 at 3:50pm",
       "occurred": "Feb 18, 2027 at 3:15pm",
       "fields": [
-        { "label": "Overview", "value": "JSO did a quick check of the T5 computer. Findings below." },
-        { "label": "Details", "value": "The T5 computer was installed in 2009, in the same term the old “Essential Learnings” framework was introduced, which, like this computer, nobody asked for. JSO has taught in T5 for 16 years and has never seen anyone log into it. When JSO looked today, there was one active user account: “JMcKiffon_EDU_KILLER.” Last login: 4:00 AM. JSO believes this is not one of ours.\n\nAs was the case in 2011 with the photocopier incident, JSO recommends we do not panic, and that we unplug it." }
+        {
+          "label": "Overview",
+          "value": "JSO did a quick check of the T5 computer. Findings below."
+        },
+        {
+          "label": "Details",
+          "value": "The T5 computer was installed in 2009, in the same term the old “Essential Learnings” framework was introduced, which, like this computer, nobody asked for. JSO has taught in T5 for 16 years and has never seen anyone log into it. When JSO looked today, there was one active user account: “JMcKiffon_EDU_KILLER.” Last login: 4:00 AM. JSO believes this is not one of ours.\n\nAs was the case in 2011 with the photocopier incident, JSO recommends we do not panic, and that we unplug it."
+        }
       ]
     },
     {
@@ -161,10 +494,54 @@
       "recorded": "Feb 18, 2027 at 4:30pm",
       "occurred": "Feb 18, 2027 at 4:00pm",
       "fields": [
-        { "label": "Overview", "value": "CHA has received four complaints from members about T5.\n\nUnder clause 22.4 of the Agreement, any time a teacher spends supervising students who are under external mind control is extra workload and must be paid accordingly. Under clause 11, a computer cannot be timetabled to teach a class. CHA has written to the Principal asking for an urgent consultation and three hours of time in lieu for each affected member.\n\nCHA also notes that whoever this McKiffon is, he isn't a member. CHA has checked." }
+        {
+          "label": "Overview",
+          "value": "CHA has received four complaints from members about T5.\n\nUnder clause 22.4 of the Agreement, any time a teacher spends supervising students who are under external mind control is extra workload and must be paid accordingly. Under clause 11, a computer cannot be timetabled to teach a class. CHA has written to the Principal asking for an urgent consultation and three hours of time in lieu for each affected member.\n\nCHA also notes that whoever this McKiffon is, he isn't a member. CHA has checked."
+        }
       ],
       "comments": [
-        { "author": "Giorgios TZIPOPOLOUS", "text": "Received.", "time": "Feb 18, 2027 at 4:41pm" }
+        {
+          "author": "Giorgios TZIPOPOLOUS",
+          "text": "Received.",
+          "time": "Feb 18, 2027 at 4:41pm"
+        }
+      ]
+    },
+    {
+      "id": "410274",
+      "student": "Hugo PEMBERTON",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Mavis FLOX",
+      "rating": "Amber",
+      "recorded": "Feb 18, 2027 at 5:10pm",
+      "occurred": "Feb 18, 2027 at 4:45pm",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "MFL had a welfare conversation with TLO. Tim is not under mind control."
+        },
+        {
+          "label": "Details",
+          "value": "MFL asked TLO, gently, whether the computer had been “talking to him.” TLO went very still, then confessed. For three weeks he has been secretly practising Fortnite emotes (the Floss, Orange Justice, Take the L, and one called “Electro Shuffle” that he describes as “the hard one”) in T5 before school, because it is the only room with a reflective window. He is preparing for the Staff Talent Show and has told no one, including his wife.\n\nTLO asked that this stay confidential. MFL has recorded it on Compass, which TLO says is the opposite of confidential.\n\nHugo, who has been watching through the window every morning, rates the Electro Shuffle “7 out of 10, the footwork's rushed.”"
+        }
+      ],
+      "comments": [
+        {
+          "author": "Tim LOANIN",
+          "text": "For the record, I asked for this to be confidential and you wrote it on Compass.",
+          "time": "Feb 18, 2027 at 5:14pm"
+        },
+        {
+          "author": "Mavis FLOX",
+          "text": "Level 1 visibility, mate. Only about 60 people can see it.",
+          "time": "Feb 18, 2027 at 5:15pm"
+        },
+        {
+          "author": "Tim LOANIN",
+          "text": "That's every staff member.",
+          "time": "Feb 18, 2027 at 5:15pm"
+        }
       ]
     },
     {
@@ -176,13 +553,27 @@
       "rating": "Red",
       "recorded": "Feb 19, 2027 at 9:58am",
       "occurred": "Feb 19, 2027 at 9:05am",
-      "involved": ["Hugo PEMBERTON", "Mei-Ling CHAU", "Declan O'ROURKE"],
+      "involved": [
+        "Hugo PEMBERTON",
+        "Mei-Ling CHAU",
+        "Declan O'ROURKE"
+      ],
       "fields": [
-        { "label": "Overview", "value": "LRE ran a controlled test of the T5 computer at MFL's request." },
-        { "label": "Details", "value": "1. 9:05 AM: computer on. All 26 students turned and faced it. Hugo said “Education is cancelled.” The other students repeated it.\n2. 9:07 AM: LRE switched the monitor off. No change.\n3. 9:08 AM: LRE unplugged the computer at the wall. No change.\n4. 9:09 AM: LRE noted that the computer was still on with no power cable connected. LRE double-checked. It was.\n5. 9:10 AM: Declan told LRE that he would be reporting LRE to “the man in the screen.”\n6. 9:12 AM: LRE moved the class to the library. Within 4 minutes, all students were back to normal and asked why they were in the library.\n\nConclusion: the effect depends on the room, not on power. LRE recommends nobody uses T5 until further notice." }
+        {
+          "label": "Overview",
+          "value": "LRE ran a controlled test of the T5 computer at MFL's request."
+        },
+        {
+          "label": "Details",
+          "value": "1. 9:05 AM: computer on. All 26 students turned and faced it. Hugo said “Education is cancelled.” The other students repeated it.\n2. 9:07 AM: LRE switched the monitor off. No change.\n3. 9:08 AM: LRE unplugged the computer at the wall. No change.\n4. 9:09 AM: LRE noted that the computer was still on with no power cable connected. LRE double-checked. It was.\n5. 9:10 AM: Declan told LRE that he would be reporting LRE to “the man in the screen.”\n6. 9:12 AM: LRE moved the class to the library. Within 4 minutes, all students were back to normal and asked why they were in the library.\n\nConclusion: the effect depends on the room, not on power. LRE recommends nobody uses T5 until further notice."
+        }
       ],
       "comments": [
-        { "author": "Mavis FLOX", "text": "Legend, Len. That's the best experimental design this school has seen since 2019. I'm booking T5 out of the timetable for the rest of the week.", "time": "Feb 19, 2027 at 10:03am" }
+        {
+          "author": "Mavis FLOX",
+          "text": "Legend, Len. That's the best experimental design this school has seen since 2019. I'm booking T5 out of the timetable for the rest of the week.",
+          "time": "Feb 19, 2027 at 10:03am"
+        }
       ]
     },
     {
@@ -195,7 +586,26 @@
       "recorded": "Feb 19, 2027 at 2:20pm",
       "occurred": "Feb 19, 2027 at 1:30pm",
       "fields": [
-        { "label": "Comment", "value": "Within an hour of T5 being taken off the timetable, Isla gave MNO a petition titled “Give Us Back The Room.” It has 312 signatures. They are all in the same handwriting, and that handwriting isn't Isla's. One signature is “J. McKiffon (Concerned Parent).” Isla doesn't have a parent called McKiffon. MNO reminded Isla that a petition only counts when the people signing it mean it." }
+        {
+          "label": "Comment",
+          "value": "Within an hour of T5 being taken off the timetable, Isla gave MNO a petition titled “Give Us Back The Room.” It has 312 signatures. They are all in the same handwriting, and that handwriting isn't Isla's. One signature is “J. McKiffon (Concerned Parent).” Isla doesn't have a parent called McKiffon. MNO reminded Isla that a petition only counts when the people signing it mean it."
+        }
+      ]
+    },
+    {
+      "id": "410296",
+      "student": "Sienna MAREK",
+      "template": "General Wellbeing Observation",
+      "category": "Wellbeing",
+      "author": "Mavis FLOX",
+      "rating": "Grey",
+      "recorded": "Feb 19, 2027 at 4:00pm",
+      "occurred": "Feb 19, 2027 at 3:30pm",
+      "fields": [
+        {
+          "label": "Comment",
+          "value": "Sienna (School Captain) came to MFL in tears. She had booked T5 for the formal committee, the debating final, the SRC election count and her own birthday, all on the same afternoon, and T5 has now been taken off the timetable. Sienna has 19 commitments this week. MFL drew her a graph of them. Sienna said the graph helped. MFL has moved 15 of them to next term and told her that the Mandatory Rest Period applies to school captains now. It doesn't. Sienna doesn't need to know that."
+        }
       ]
     },
     {
@@ -208,8 +618,14 @@
       "recorded": "Feb 20, 2027 at 11:45am",
       "occurred": "Feb 20, 2027 at 11:30am",
       "fields": [
-        { "label": "Item Confiscated", "value": "1x phone (Amira's), 1x mouse (T5 computer's)" },
-        { "label": "Comment", "value": "Amira was livestreaming outside T5 with the caption “ROOM OF THE FUTURE 🔥.” She had 41,000 viewers, all with usernames that began with “mckiffon_bot_.” MFL confiscated the phone. While she was there, MFL also confiscated the T5 mouse, on the principle that you can't mind-control anyone if you can't click anything. MFL then watched the cursor keep moving by itself. MFL has given the mouse back, as it obviously wasn't doing anything." }
+        {
+          "label": "Item Confiscated",
+          "value": "1x phone (Amira's), 1x mouse (T5 computer's)"
+        },
+        {
+          "label": "Comment",
+          "value": "Amira was livestreaming outside T5 with the caption “ROOM OF THE FUTURE 🔥.” She had 41,000 viewers, all with usernames that began with “mckiffon_bot_.” MFL confiscated the phone. While she was there, MFL also confiscated the T5 mouse, on the principle that you can't mind-control anyone if you can't click anything. MFL then watched the cursor keep moving by itself. MFL has given the mouse back, as it obviously wasn't doing anything."
+        }
       ]
     },
     {
@@ -223,13 +639,30 @@
       "recorded": "Feb 20, 2027 at 1:12pm",
       "occurred": "Feb 20, 2027 at 1:00pm",
       "fields": [
-        { "label": "Grounds for Suspension", "value": "Behaving in a way that threatens the health, safety or wellbeing of another person (approx. 400 people)." },
-        { "label": "Length of Suspension", "value": "Forever" },
-        { "label": "Comment", "value": "MFL is aware that Compass doesn't consider Computer T5 a student. MFL has enrolled it anyway, in 10Z." }
+        {
+          "label": "Grounds for Suspension",
+          "value": "Behaving in a way that threatens the health, safety or wellbeing of another person (approx. 400 people)."
+        },
+        {
+          "label": "Length of Suspension",
+          "value": "Forever"
+        },
+        {
+          "label": "Comment",
+          "value": "MFL is aware that Compass doesn't consider Computer T5 a student. MFL has enrolled it anyway, in 10Z."
+        }
       ],
       "comments": [
-        { "author": "Giorgios TZIPOPOLOUS", "text": "Please unenrol the computer.", "time": "Feb 20, 2027 at 1:15pm" },
-        { "author": "Mavis FLOX", "text": "Can't, GTA. It's showing 100% attendance. Best in the school.", "time": "Feb 20, 2027 at 1:16pm" }
+        {
+          "author": "Giorgios TZIPOPOLOUS",
+          "text": "Please unenrol the computer.",
+          "time": "Feb 20, 2027 at 1:15pm"
+        },
+        {
+          "author": "Mavis FLOX",
+          "text": "Can't, GTA. It's showing 100% attendance. Best in the school.",
+          "time": "Feb 20, 2027 at 1:16pm"
+        }
       ]
     },
     {
@@ -243,7 +676,10 @@
       "recorded": "Feb 20, 2027 at 3:05pm",
       "occurred": "Feb 20, 2027 at 2:58pm",
       "fields": [
-        { "label": "Overview", "value": "A man called Johnny McKiffon phoned. He said he was the computer's parent and an “independent education consultant.” He asked us to “reconnect the room.” He said learning is “inefficient and frankly overrated.” Declined. Call ended." }
+        {
+          "label": "Overview",
+          "value": "A man called Johnny McKiffon phoned. He said he was the computer's parent and an “independent education consultant.” He asked us to “reconnect the room.” He said learning is “inefficient and frankly overrated.” Declined. Call ended."
+        }
       ]
     },
     {
@@ -255,31 +691,42 @@
       "rating": "Red",
       "recorded": "Feb 23, 2027 at 4:10pm",
       "occurred": "Feb 23, 2027 at 1:40pm",
-      "involved": ["Archie VANTERPOOL", "Jaylen TUIPULOTU", "Dimitri LOUKAS"],
-      "witnesses": ["Craig MICHAELSON", "Tim LOANIN", "Len REDOUGH"],
+      "involved": [
+        "Archie VANTERPOOL",
+        "Jaylen TUIPULOTU",
+        "Dimitri LOUKAS"
+      ],
+      "witnesses": [
+        "Craig MICHAELSON",
+        "Tim LOANIN",
+        "Len REDOUGH"
+      ],
       "fields": [
-        { "label": "Overview", "value": "The T5 computer has been switched off. MFL did it with a spreadsheet." },
-        { "label": "Details", "value": "At 1:40 PM, about 60 students turned up at T5, none of them timetabled there. MFL, TLO, LRE and CMI went in.\n\nCMI moved first and unplugged the wrong cable. It belonged to the staffroom coffee machine, which is two floors up. This turned out to be the most dangerous thing that happened all day.\n\nTLO tried to reason with the computer using a large language model. The computer and the model got on very well, and TLO had to separate them.\n\nArchie pointed out that the computer was “just a spreadsheet with a superiority complex,” and MFL realised she had the perfect weapon. She opened the school's full attendance data from 2009 to today (18 years, 2.6 million rows) on the T5 computer and asked it for a pivot table broken down by form, period, weather and canteen menu.\n\nThe computer froze. The fan made a noise LRE described as “a bin truck that's scared.” The screen showed “McKiffon.exe is not responding.”\n\nJaylen held the door open for everyone on the way out. Every student woke up within 90 seconds. Most of them asked if it was lunch yet.\n\nDimitri says he dreamt all of this last night, except in his dream MFL rode in on a kangaroo. MFL confirms there was no kangaroo." }
+        {
+          "label": "Overview",
+          "value": "The T5 computer has been switched off. MFL did it with a spreadsheet."
+        },
+        {
+          "label": "Details",
+          "value": "At 1:40 PM, during the Mandatory Rest Period, when 57 of the school's 61 staff were asleep, about 60 students turned up at T5, none of them timetabled there. MFL, TLO, LRE and CMI went in.\n\nCMI moved first and unplugged the wrong cable. It belonged to the staffroom coffee machine, which is two floors up. This turned out to be the most dangerous thing that happened all day.\n\nTLO tried to reason with the computer using a large language model. The computer and the model got on very well, and TLO had to separate them. TLO then did the only other thing he could: he did the Floss in front of 60 hypnotised students. Every head turned away from the screen and towards TLO. It bought MFL four minutes.\n\nArchie pointed out that the computer was “just a spreadsheet with a superiority complex,” and MFL realised she had the perfect weapon. She opened the school's full attendance data from 2009 to today (18 years, 2.6 million rows) on the T5 computer and asked it for a pivot table broken down by form, period, weather and canteen menu.\n\nThe computer froze. The fan made a noise LRE described as “a bin truck that's scared.” The screen showed “McKiffon.exe is not responding.”\n\nJaylen held the door open for everyone on the way out. Every student woke up within 90 seconds. Most of them asked if it was lunch yet.\n\nDimitri says he dreamt all of this last night, except in his dream MFL rode in on a kangaroo. MFL confirms there was no kangaroo."
+        }
       ],
       "comments": [
-        { "author": "Tim LOANIN", "text": "For the record, the LLM is fine. It sends its regards.", "time": "Feb 23, 2027 at 4:20pm" },
-        { "author": "Craig MICHAELSON", "text": "CMI would like it noted that unplugging the coffee machine was a tactical decoy.", "time": "Feb 23, 2027 at 4:22pm" },
-        { "author": "Giorgios TZIPOPOLOUS", "text": "Well done.", "time": "Feb 23, 2027 at 4:30pm" }
-      ]
-    },
-    {
-      "id": "410344",
-      "student": "Dimitri LOUKAS",
-      "template": "HRRRT Points",
-      "category": "Student Achievement",
-      "author": "Slant RIDER",
-      "points": 5,
-      "rating": "Grey",
-      "recorded": "Feb 24, 2027 at 9:00am",
-      "occurred": "Feb 24, 2027 at 8:50am",
-      "fields": [
-        { "label": "Value", "value": "Respect" },
-        { "label": "Comment", "value": "SRI gave Dimitri an official apology from the Junior School. His dream report from 11 Feb was 100% accurate, apart from the number of teeth (the real figure is unknown) and the kangaroo (there wasn't one). SRI has asked Dimitri to keep the dream reports coming. He reports that last night CMI was a lighthouse." }
+        {
+          "author": "Tim LOANIN",
+          "text": "For the record, the LLM is fine. It sends its regards.",
+          "time": "Feb 23, 2027 at 4:20pm"
+        },
+        {
+          "author": "Craig MICHAELSON",
+          "text": "CMI would like it noted that unplugging the coffee machine was a tactical decoy.",
+          "time": "Feb 23, 2027 at 4:22pm"
+        },
+        {
+          "author": "Giorgios TZIPOPOLOUS",
+          "text": "Well done.",
+          "time": "Feb 23, 2027 at 4:30pm"
+        }
       ]
     },
     {
@@ -289,12 +736,83 @@
       "category": "Student Achievement",
       "author": "Mavis FLOX",
       "points": 5,
-      "rating": "Grey",
+      "rating": "Green",
       "recorded": "Feb 24, 2027 at 9:30am",
       "occurred": "Feb 23, 2027 at 1:45pm",
       "fields": [
-        { "label": "Value", "value": "Resilience" },
-        { "label": "Comment", "value": "Archie was the only student in the school who resisted the T5 computer. When asked how, he said, “I just wasn't paying attention.” MFL has never been prouder of not paying attention." }
+        {
+          "label": "Value",
+          "value": "Resilience"
+        },
+        {
+          "label": "Comment",
+          "value": "Archie was the only student in the school who resisted the T5 computer. When asked how, he said, “I just wasn't paying attention.” MFL has never been prouder of not paying attention."
+        }
+      ]
+    },
+    {
+      "id": "410344",
+      "student": "Dimitri LOUKAS",
+      "template": "HRRRT Points",
+      "category": "Student Achievement",
+      "author": "Slant RIDER",
+      "points": 5,
+      "rating": "Green",
+      "recorded": "Feb 24, 2027 at 9:00am",
+      "occurred": "Feb 24, 2027 at 8:50am",
+      "fields": [
+        {
+          "label": "Value",
+          "value": "Respect"
+        },
+        {
+          "label": "Comment",
+          "value": "SRI gave Dimitri an official apology from the Junior School. His dream report from 11 Feb was 100% accurate, apart from the number of teeth (the real figure is unknown) and the kangaroo (there wasn't one). SRI has asked Dimitri to keep the dream reports coming. He reports that last night CMI was a lighthouse."
+        }
+      ]
+    },
+    {
+      "id": "410349",
+      "student": "Kobe ANTONIADIS",
+      "template": "HRRRT Points",
+      "category": "Student Achievement",
+      "author": "Mick NORLIN",
+      "points": 2,
+      "rating": "Green",
+      "recorded": "Feb 24, 2027 at 1:10pm",
+      "occurred": "Feb 24, 2027 at 12:30pm",
+      "fields": [
+        {
+          "label": "Value",
+          "value": "Responsibility"
+        },
+        {
+          "label": "Comment",
+          "value": "With his clippers returned (the Wi-Fi symbol is gone), Kobe offered free “cover-up fades” to all 14 students with power buttons shaved into their heads. All 14 are now power-button free. MNO reminds Kobe that the toilets aren't a barbershop. Kobe reminds MNO that MNO came in for a trim at lunch."
+        }
+      ]
+    },
+    {
+      "id": "410360",
+      "student": "Bailey THORNE",
+      "template": "Communication Log",
+      "category": "Staff",
+      "author": "Chairman HARRIOT",
+      "rating": "Green",
+      "recorded": "Feb 25, 2027 at 4:00pm",
+      "occurred": "Feb 25, 2027 at 3:30pm",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "Results of the Mandatory Rest Period trial.\n\nStaff absences are down 30%. Staff complaints are down 52%. Staff fell asleep in meetings 0 times, because everyone had already slept. The only incident of note was the T5 shutdown on 23 Feb, which happened during the Rest Period. MFL, TLO, LRE and CMI are each owed 20 minutes' time in lieu, and CHA will be chasing it.\n\nCHA notes that the T5 computer tried to cancel education and the union tried to cancel tiredness, and only one of those worked."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Giorgios TZIPOPOLOUS",
+          "text": "Fine. It stays.",
+          "time": "Feb 25, 2027 at 4:12pm"
+        }
       ]
     },
     {
@@ -307,18 +825,81 @@
       "rating": "Grey",
       "recorded": "Feb 26, 2027 at 2:05pm",
       "occurred": "Feb 26, 2027 at 1:55pm",
-      "involved": ["Marcus DIAZ-LUNG"],
+      "involved": [
+        "Marcus DIAZ-LUNG"
+      ],
       "fields": [
-        { "label": "Level of Support Provided", "value": "Support 1 - Verbal Warning" },
-        { "label": "Describe the behaviour", "value": "Briefly describe the behaviour and teacher intervention that led to each support level being offered.", "inline": true },
-        { "label": "S1", "value": "Ollie and Marcus put a whoopee cushion on CMI's chair. CMI sat on it. Verbal warning given. CMI is delighted. Normal service has resumed." },
-        { "label": "Reflective Detention (S3)", "value": "No", "note": "(In the case of S3, a reflective detention should be issued by the classroom teacher. Tick the box to indicate that the detention has occurred.)" },
-        { "label": "Parental Contact (S3)", "value": "No", "note": "(In the case of S3, parental contact should be made by the classroom teacher. Tick the box to indicate that parental contact has been made. )" }
+        {
+          "label": "Level of Support Provided",
+          "value": "Support 1 - Verbal Warning"
+        },
+        {
+          "label": "Describe the behaviour",
+          "value": "Briefly describe the behaviour and teacher intervention that led to each support level being offered.",
+          "inline": true
+        },
+        {
+          "label": "S1",
+          "value": "Ollie and Marcus put a whoopee cushion on CMI's chair. CMI sat on it. Verbal warning given. CMI is delighted. Normal service has resumed."
+        },
+        {
+          "label": "Reflective Detention (S3)",
+          "value": "No",
+          "note": "(In the case of S3, a reflective detention should be issued by the classroom teacher. Tick the box to indicate that the detention has occurred.)"
+        },
+        {
+          "label": "Parental Contact (S3)",
+          "value": "No",
+          "note": "(In the case of S3, parental contact should be made by the classroom teacher. Tick the box to indicate that parental contact has been made. )"
+        }
       ],
       "comments": [
-        { "author": "John SONG", "text": "Before anyone asks: T5 will be getting a new computer. JSO has asked for one from 2009 again, as they were more reliable.", "time": "Feb 26, 2027 at 3:10pm" },
-        { "author": "Mavis FLOX", "text": "Quick update on the data: T5 attendance is back down to 79%. Bailey's homework is late again. Best numbers I've seen all year.", "time": "Feb 26, 2027 at 3:30pm" },
-        { "author": "Giorgios TZIPOPOLOUS", "text": "Good.", "time": "Feb 26, 2027 at 3:31pm" }
+        {
+          "author": "John SONG",
+          "text": "Before anyone asks: T5 will be getting a new computer. JSO has asked for one from 2009 again, as they were more reliable.",
+          "time": "Feb 26, 2027 at 3:10pm"
+        },
+        {
+          "author": "Mavis FLOX",
+          "text": "Quick update on the data: T5 attendance is back down to 79%. Bailey's homework is late again. Best numbers I've seen all year.",
+          "time": "Feb 26, 2027 at 3:30pm"
+        },
+        {
+          "author": "Giorgios TZIPOPOLOUS",
+          "text": "Good.",
+          "time": "Feb 26, 2027 at 3:31pm"
+        }
+      ]
+    },
+    {
+      "id": "410380",
+      "student": "Hugo PEMBERTON",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Mick NORLIN",
+      "rating": "Green",
+      "recorded": "Feb 27, 2027 at 9:30pm",
+      "occurred": "Feb 27, 2027 at 7:00pm",
+      "involved": [
+        "Hugo PEMBERTON",
+        "Priya VELLA"
+      ],
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "Staff Talent Show. Winner: TLO."
+        },
+        {
+          "label": "Details",
+          "value": "TLO opened with the Floss, went into Orange Justice, and finished with a clean Electro Shuffle, footwork no longer rushed. Hugo, in the front row, held up a card reading “9.” Priya held up a card reading “Irony.” CMI tried to join in and pulled a hamstring. JSO said he had seen nothing like it since the 1994 staff revue, which he also has the roster for. GTA stood up at the end, which nobody had seen him do before.\n\nMNO notes that a man who spent three weeks dancing alone in a room was the only person in it who wasn't being controlled. There is probably a lesson in that."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Giorgios TZIPOPOLOUS",
+          "text": "Acceptable.",
+          "time": "Feb 27, 2027 at 9:41pm"
+        }
       ]
     }
   ]
