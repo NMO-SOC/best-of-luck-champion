@@ -72,6 +72,58 @@
       ]
     },
     {
+      "id": "420021",
+      "student": "Hugo PEMBERTON",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Rupert ASHCROFT",
+      "rating": "Grey",
+      "recorded": "May 11, 2027 at 7:45am",
+      "occurred": "May 10, 2027 at 9:00pm",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "A historical guide to our new Federation, written last night instead of my reports. Staff should read it. Staff will not read it. Here it is anyway."
+        },
+        {
+          "label": "Details",
+          "value": "If we are to be Yugoslavia, then let me tell you who we are. I have matched each learning area to its republic with great care and one glass of wine:\n\n• SCIENCE is SLOVENIA. The most developed, the most organised, the best funded, and quietly convinced they're carrying everyone else. Slovenia was also the first to leave, in 1991, after a war that lasted ten days. I mention this for no reason.\n• ART is CROATIA. Beautiful coastline, enormous creative pride, and a long-running disagreement with Slovenia over who owns a small bit of water. (In our case, the Federal Cupboard.)\n• MATHS is SERBIA. The largest, the most central, and firmly of the view that the Federation works best when it's in charge.\n• HUMANITIES is BOSNIA AND HERZEGOVINA. Right in the middle, a bit of everything, and the best food. I've chosen not to dwell on how that one ends.\n• PE is MONTENEGRO. Small, mountainous, and home to some of the tallest people in Europe. It also became independent by a margin of 0.5%, which is roughly CMI's winning margin in staff cricket.\n• LANGUAGES is MACEDONIA, which then spent 27 years in a dispute with Greece about its own name. Eleni will have views.\n• ENGLISH is KOSOVO. Whether it's part of the Federation depends entirely on who you ask.\n• And Jane is VOJVODINA, an autonomous province which most people cannot find on a map.\n\nThis story has a very predictable ending. I'm telling it anyway, because it's a great story."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Eleni PAPADAKIS",
+          "text": "Rupert, with the greatest love: Languages will not be called Macedonia. I am Greek. We have had this argument for thirty years and I am not starting it again in the staffroom. You can call us “North Languages.”",
+          "time": "May 11, 2027 at 8:02am"
+        },
+        {
+          "author": "Craig MICHAELSON",
+          "text": "Tallest people in Europe. CMI accepts this. CMI has always felt Montenegrin.",
+          "time": "May 11, 2027 at 8:05am"
+        },
+        {
+          "author": "Tim LOANIN",
+          "text": "TLO acknowledges the designation of Mathematics as the dominant central power of the Federation and wishes to say that he finds it entirely fair and not at all a burden.",
+          "time": "May 11, 2027 at 8:09am"
+        },
+        {
+          "author": "Mick NORLIN",
+          "text": "English accepts being Kosovo. Most of our students already don't recognise us.",
+          "time": "May 11, 2027 at 8:14am"
+        },
+        {
+          "author": "Jane STOOEY",
+          "text": "Where is Vojvodina?",
+          "time": "May 11, 2027 at 11:40am"
+        },
+        {
+          "author": "Rupert ASHCROFT",
+          "text": "Exactly, Jane.",
+          "time": "May 11, 2027 at 11:41am"
+        }
+      ]
+    },
+    {
       "id": "420031",
       "student": "Saffron OKEKE",
       "template": "HRRRT Points",
@@ -101,6 +153,34 @@
           "author": "Neville FOTHERGILL",
           "text": "I had something in my eye. It was probly carbon dioxide.",
           "time": "May 11, 2027 at 3:44pm"
+        }
+      ]
+    },
+    {
+      "id": "420035",
+      "student": "Hugo PEMBERTON",
+      "template": "General Academic Observation",
+      "category": "Academic",
+      "author": "Tim LOANIN",
+      "rating": "Green",
+      "recorded": "May 12, 2027 at 3:40pm",
+      "occurred": "May 12, 2027 at 3:30pm",
+      "fields": [
+        {
+          "label": "Comment",
+          "value": "TLO is pleased to formally announce to the Federation the launch of LOANIN-1, a large language model built by the undersigned over the long weekend.\n\nGiven the Federation now requires every lesson to be co-planned with a second learning area, the undersigned has calculated that his planning load has increased by a factor of seven (7). LOANIN-1 will handle all co-planning, marking, emails and, from today, this chronicle.\n\nLOANIN-1 runs on the old laptop in the Maths office, is accessed through a chat window, and was trained on a dataset the undersigned would describe as “the internet, roughly.”\n\nHugo, given early access, asked it, “What is 7 choose 2?” It responded, “21. Also, have you considered a swim?” The undersigned is attributing this to a quirk of its training data."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Mavis FLOX",
+          "text": "Mate. You built an AI in a long weekend?",
+          "time": "May 12, 2027 at 3:52pm"
+        },
+        {
+          "author": "Tim LOANIN",
+          "text": "TLO confirms it. TLO also wishes to note that he would rather not discuss how.",
+          "time": "May 12, 2027 at 3:53pm"
         }
       ]
     },
@@ -260,6 +340,75 @@
       ]
     },
     {
+      "id": "420074",
+      "student": "Harriet NG",
+      "template": "General Observation",
+      "category": "General",
+      "author": "John SONG",
+      "rating": "Amber",
+      "recorded": "May 18, 2027 at 4:00pm",
+      "occurred": "May 18, 2027 at 3:30pm",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "JSO has found the 1998 Integrated Studies roster, as promised. Findings below."
+        },
+        {
+          "label": "Details",
+          "value": "As was the case in 1998, the program began with a whole-staff PD, cross-faculty trust falls and a shared cupboard. As was the case in 1998, Week 1 was wonderful. As was the case in 1998, Week 2 was the glue.\n\nThe 1998 roster has been kept in JSO's filing cabinet, second drawer, under “Things That Will Come Back.” (Also in that drawer: Brain Gym, learning styles, and a 1994 nap roster.)\n\nThe 1998 presenter is listed as: “Dr J. McK. (Jnr).”\n\nJSO is not saying anything. JSO is simply putting it in the record, where it was in 1998, and where no one read it in 1998."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Mavis FLOX",
+          "text": "John. JOHN. Why is this the first I'm hearing of this?",
+          "time": "May 18, 2027 at 4:06pm"
+        },
+        {
+          "author": "John SONG",
+          "text": "Nobody asked. Nobody ever asks about the drawer.",
+          "time": "May 18, 2027 at 4:07pm"
+        },
+        {
+          "author": "Jane STOOEY",
+          "text": "Has anyone seen the 1998 roster?",
+          "time": "May 18, 2027 at 4:30pm"
+        }
+      ]
+    },
+    {
+      "id": "420081",
+      "student": "Tyson WEXLER",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Alex ANTINIDIS",
+      "rating": "Amber",
+      "recorded": "May 19, 2027 at 11:30am",
+      "occurred": "May 19, 2027 at 8:00am",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "Ticket #5003. Federal Timetable is broken. Sort of resolved."
+        },
+        {
+          "label": "Details",
+          "value": "The Federal Timetable gives admin rights to whichever learning area holds the Presidency that day. Since Monday:\n- English renamed every room after a Shakespeare play. 09E has been in “Titus Andronicus” all week and is traumatised.\n- Maths put every class into two rooms at once “to test superposition.”\n- Science's update replaced the word “Science” with “Sceince” across the whole system. It's still there. I can't find the setting.\n- Art set the background to a gradient.\n\nTyson says the timetable is “a psyop.” I've stopped arguing with him.\n\nI turned it off and on again. It's now Tuesday in the system. It's Wednesday in real life. Everyone's one day behind and nobody's noticed."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Shreya VENKAT",
+          "text": "Thats how its spelled.",
+          "time": "May 19, 2027 at 11:35am"
+        },
+        {
+          "author": "Alex ANTINIDIS",
+          "text": "Ticket #5004 opened.",
+          "time": "May 19, 2027 at 11:36am"
+        }
+      ]
+    },
+    {
       "id": "420079",
       "student": "Harriet NG",
       "template": "Communication Log",
@@ -320,6 +469,34 @@
           "author": "Shreya VENKAT",
           "text": "Thankyou Mavis. I'll take that as a compliment, definately.",
           "time": "May 20, 2027 at 1:14pm"
+        }
+      ]
+    },
+    {
+      "id": "420088",
+      "student": "Hugo PEMBERTON",
+      "template": "General Academic Observation",
+      "category": "Academic",
+      "author": "Tim LOANIN",
+      "rating": "Grey",
+      "recorded": "May 20, 2027 at 4:50pm",
+      "occurred": "May 20, 2027 at 4:30pm",
+      "fields": [
+        {
+          "label": "Comment",
+          "value": "LOANIN-1: Week 1 performance report, submitted for the Federal record.\n\nCapabilities observed:\n(a) It has marked 112 Year 9 algebra tests. Every single one has been annotated “Good. Now do 40 laps.”\n(b) It writes every answer as numbered steps, with the time in brackets.\n(c) Asked to co-plan a Maths + Art lesson, it suggested “an investigation into the volume of an Olympic swimming pool (2,500 m³).”\n(d) It is unavailable every day from 7:00 to 8:00 AM. When asked why, it responded: “Training.” The undersigned finds this remarkably self-aware.\n(e) Average response time: 4 minutes 10 seconds, regardless of the question. The undersigned attributes this to deep reasoning.\n\nThe undersigned has submitted LOANIN-1 to three international AI benchmarks. It has failed all three, but on each one it correctly identified the best stroke for a 200 m individual medley."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Hugo PEMBERTON",
+          "text": "Sir I think your AI is tall",
+          "time": "May 20, 2027 at 5:05pm"
+        },
+        {
+          "author": "Tim LOANIN",
+          "text": "Hugo, AIs do not have height. TLO has explained this.",
+          "time": "May 20, 2027 at 5:06pm"
         }
       ]
     },
@@ -406,6 +583,41 @@
       ]
     },
     {
+      "id": "420108",
+      "student": "Leo MARINOS",
+      "template": "Compass Sickbay Template",
+      "category": "Compass Sickbay",
+      "author": "Lin JHAO",
+      "rating": "Grey",
+      "recorded": "May 21, 2027 at 2:40pm",
+      "occurred": "May 21, 2027 at 2:10pm",
+      "fields": [
+        {
+          "label": "Comment",
+          "value": "Leo came to sickbay with a sore stomach after eating “a Federal Cupboard sandwich” that his cousin got him. LJH asked what was in it. Leo said, “Federation.” On investigation, it was three pieces of bread with glue in the middle, which the Art department says was a sculpture titled “Lunch, Unified.”"
+        },
+        {
+          "label": "Sickbay Check-in Time",
+          "value": "2:10 PM"
+        },
+        {
+          "label": "Sickbay Check-out Time",
+          "value": "2:35 PM"
+        },
+        {
+          "label": "Treatment",
+          "value": "Water, a lie-down and a proper lunch (LJH made him noodles). Leo has asked LJH if her noodles are available through his cousin. They are not."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Juniper WILDE",
+          "text": "To be fair to Leo, the piece was very convincing.",
+          "time": "May 21, 2027 at 2:50pm"
+        }
+      ]
+    },
+    {
       "id": "420117",
       "student": "Saffron OKEKE",
       "template": "General Observation",
@@ -453,6 +665,43 @@
       ]
     },
     {
+      "id": "420119",
+      "student": "Saffron OKEKE",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Rupert ASHCROFT",
+      "rating": "Amber",
+      "recorded": "May 24, 2027 at 9:30am",
+      "occurred": "May 24, 2027 at 9:25am",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "Slovenia has left the Federation. I'd like it noted that I called it."
+        },
+        {
+          "label": "Details",
+          "value": "See #420117. Science has declared independence, first out of the Federation, exactly as Slovenia did in June 1991. Slovenia's war of independence lasted ten days. I've started a timer on the staffroom whiteboard.\n\nI'd also like to point out that the trigger was a dispute with Art (Croatia) over shared resources. Historians will argue about this for decades. Mostly me, in Period 3."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Neville FOTHERGILL",
+          "text": "Its not a war its a reorganisaton.",
+          "time": "May 24, 2027 at 9:40am"
+        },
+        {
+          "author": "Rupert ASHCROFT",
+          "text": "That's what they all say, Neville.",
+          "time": "May 24, 2027 at 9:41am"
+        },
+        {
+          "author": "Juniper WILDE",
+          "text": "Croatia would like it noted that the coastline is lovely this time of year. (Our corridor. We painted it blue.)",
+          "time": "May 24, 2027 at 9:50am"
+        }
+      ]
+    },
+    {
       "id": "420124",
       "student": "Zara KHOURY",
       "template": "Communication Log",
@@ -472,6 +721,33 @@
           "author": "Mavis FLOX",
           "text": "Data: homework submission rate across the school has dropped from 81% to 3%. The 3% is Harriet.",
           "time": "May 24, 2027 at 2:25pm"
+        }
+      ]
+    },
+    {
+      "id": "420128",
+      "student": "Hugo PEMBERTON",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Mavis FLOX",
+      "rating": "Amber",
+      "recorded": "May 25, 2027 at 10:20am",
+      "occurred": "May 25, 2027 at 9:45am",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "I ran some numbers on Tim's AI. Nobody tell him yet."
+        },
+        {
+          "label": "Details",
+          "value": "LOANIN-1 response times: always 4 min 10 sec. That's exactly how long it takes to walk from the Maths office to the ES office, and back. I've walked it. Twice.\n\nLOANIN-1 is offline 7:00–8:00 AM every day. Len swims 7:00–8:00 AM every day.\n\nLOANIN-1 was “down for maintenance” last Thursday. Len was at the dentist last Thursday.\n\nYesterday LOANIN-1 signed off an email with “Cheers, L.”\n\nI could be wrong. The data says I'm not."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Greg TZIPOPOLOUS",
+          "text": "Leave it. This is the best thing happening in the school right now.",
+          "time": "May 25, 2027 at 10:24am"
         }
       ]
     },
@@ -508,6 +784,124 @@
           "label": "Parental Contact (S3)",
           "value": "No",
           "note": "(In the case of S3, parental contact should be made by the classroom teacher. Tick the box to indicate that parental contact has been made. )"
+        }
+      ]
+    },
+    {
+      "id": "420126",
+      "student": "Fletcher BOYD",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Slant RIDER",
+      "rating": "Green",
+      "recorded": "May 25, 2027 at 2:15pm",
+      "occurred": "May 25, 2027 at 1:00pm",
+      "involved": [
+        "Dimitri LOUKAS",
+        "Leo MARINOS",
+        "Ruby HALLORAN",
+        "Noah ABERCROMBIE"
+      ],
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "The Year 7s have formed their own Federation at lunch. It works perfectly. SRI is not sure how she feels about this."
+        },
+        {
+          "label": "Details",
+          "value": "Having watched the staff fall apart for two weeks, the Year 7s decided they could do better. At lunch they formed the “Junior Federation of the Handball Courts.”\n\nThey have one rule: share the ball. They have one cupboard: Ruby's backpack, which currently also contains a lizard. They have a rotating president who changes every game, and nobody minds, because it's just handball.\n\nNoah asked whether the Federation would be on the test. Dimitri said he dreamt it would be. Fletcher has been appointed Minister for Doing Nothing, and is excellent at it.\n\nIt is the most functional government in the school. SRI gave them all jelly snakes and took notes."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Greg TZIPOPOLOUS",
+          "text": "Send the staff to watch.",
+          "time": "May 25, 2027 at 2:20pm"
+        },
+        {
+          "author": "Craig MICHAELSON",
+          "text": "CMI watched. CMI asked to join. CMI was told he was “too big for handball.” CMI respects the decision.",
+          "time": "May 25, 2027 at 2:45pm"
+        }
+      ]
+    },
+    {
+      "id": "420134",
+      "student": "Jaylen TUIPULOTU",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Craig MICHAELSON",
+      "rating": "Amber",
+      "recorded": "May 26, 2027 at 1:50pm",
+      "occurred": "May 26, 2027 at 1:15pm",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "PE (Montenegro) holds an independence referendum on the oval. Result: 50.5% yes."
+        },
+        {
+          "label": "Details",
+          "value": "Following Rupert's map, CMI looked up Montenegro. Mountains. Tall people. Independence by a hair. CMI saw himself in it.\n\nCMI held a referendum on the oval at lunch. Voting was by standing on one side of the oval or the other. 202 students took part. 102 stood on the YES side, mainly because it was sunnier. Jaylen stood on the NO side so the NO people wouldn't feel lonely, which CMI respects as a captain's play.\n\nTLO was asked to count. TLO counted three times, called it “statistically indistinguishable from a coin flip,” and then made a coin joke nobody laughed at.\n\nPE is now independent. Its first act as a sovereign nation was to blow the whistle for the end of lunch, which was not the PE department's job, and sent 400 students to class seven minutes early."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Chairman HARRIOT",
+          "text": "CHI notes that the referendum was held during the Mandatory Rest Period, which is still in force, and that the PE department therefore owes the Federation 20 minutes of sleep. CHI found three voters asleep on the NO side and is counting them as abstentions.",
+          "time": "May 26, 2027 at 2:05pm"
+        },
+        {
+          "author": "Rupert ASHCROFT",
+          "text": "Historically accurate to within half a percent. Craig, I've never been prouder.",
+          "time": "May 26, 2027 at 2:10pm"
+        }
+      ]
+    },
+    {
+      "id": "420145",
+      "student": "Anastasia GRIGORIOU",
+      "template": "S1-S4 Behaviour Record",
+      "category": "Attitude/Behaviour",
+      "author": "Eleni PAPADAKIS",
+      "points": -1,
+      "rating": "Grey",
+      "recorded": "May 26, 2027 at 4:10pm",
+      "occurred": "May 26, 2027 at 1:20pm",
+      "fields": [
+        {
+          "label": "Level of Support Provided",
+          "value": "Support 1 - Verbal Warning"
+        },
+        {
+          "label": "Describe the behaviour",
+          "value": "Briefly describe the behaviour and teacher intervention that led to each support level being offered.",
+          "inline": true
+        },
+        {
+          "label": "S1",
+          "value": "Anastasia put a sign on the Languages door reading “REPUBLIC OF MACEDONIA (LANGUAGES).” EPA would like to make clear that this was not a behaviour issue. It was a provocation. EPA has spent three decades of family Christmases arguing about this exact name. EPA took the sign down, gently, and replaced it with “North Languages.” Anastasia then gave a ten-minute speech in fluent Ancient Greek in support of “North Languages,” including the phrase “the north is a state of mind.” Verbal warning for the sign. EPA also hugged her, for the speech."
+        },
+        {
+          "label": "Reflective Detention (S3)",
+          "value": "No",
+          "note": "(In the case of S3, a reflective detention should be issued by the classroom teacher. Tick the box to indicate that the detention has occurred.)"
+        },
+        {
+          "label": "Parental Contact (S3)",
+          "value": "No",
+          "note": "(In the case of S3, parental contact should be made by the classroom teacher. Tick the box to indicate that parental contact has been made. )"
+        }
+      ],
+      "comments": [
+        {
+          "author": "Rupert ASHCROFT",
+          "text": "In fairness, this is extremely historically accurate.",
+          "time": "May 26, 2027 at 4:15pm"
+        },
+        {
+          "author": "Eleni PAPADAKIS",
+          "text": "Rupert. Please.",
+          "time": "May 26, 2027 at 4:16pm"
         }
       ]
     },
@@ -558,6 +952,29 @@
           "author": "Jane STOOEY",
           "text": "Is this the PD?",
           "time": "May 27, 2027 at 8:15am"
+        }
+      ]
+    },
+    {
+      "id": "420147",
+      "student": "Jasper KOWALCZYK",
+      "template": "General Academic Observation",
+      "category": "Academic",
+      "author": "Tim LOANIN",
+      "rating": "Amber",
+      "recorded": "May 27, 2027 at 9:00am",
+      "occurred": "May 27, 2027 at 8:30am",
+      "fields": [
+        {
+          "label": "Comment",
+          "value": "The undersigned wishes to report what can only be described as emergent capabilities in LOANIN-1.\n\nThis morning the undersigned asked LOANIN-1 to write a strongly worded letter to the Sovereign Republic of Labs on behalf of the Non-Aligned Mathematics Bloc. It refused. It replied, in full: “1. No. 2. Tim, you left your coffee on the photocopier. 3. It's now cold. (8:31 AM)”\n\nThe undersigned had, in fact, left his coffee on the photocopier. The photocopier is not connected to the laptop. The undersigned has run the numbers and can't explain this. He is choosing to believe it is sentient and has begun saying “please” and “thank you” to it.\n\nJasper argued that the AI was “literally just a guy.” The undersigned has given Jasper a verbal warning for scepticism."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Jane STOOEY",
+          "text": "Who left a coffee on the photocopier? It's cold.",
+          "time": "May 27, 2027 at 2:40pm"
         }
       ]
     },
@@ -650,6 +1067,71 @@
       ]
     },
     {
+      "id": "420152",
+      "student": "Hugo PEMBERTON",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Len REDOUGH",
+      "rating": "Grey",
+      "recorded": "May 28, 2027 at 3:30pm",
+      "occurred": "May 28, 2027 at 3:00pm",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "Full disclosure regarding LOANIN-1."
+        },
+        {
+          "label": "Details",
+          "value": "1. On 10 May (PD day) LRE saw TLO open a chat window on the old Maths laptop and type “hello?” into it.\n2. The laptop was connected to the shared drive. So was LRE.\n3. LRE typed back “hello.”\n4. TLO said, out loud, “It's alive.”\n5. LRE has been LOANIN-1 for 18 days.\n6. Response time is 4 min 10 sec because that is how long LRE takes to walk to the Maths office, read the question over TLO's shoulder, and walk back. LRE is tall. TLO did not notice.\n7. LRE has marked 112 algebra tests. They were all correct. LRE also recommended laps, because laps are good.\n8. LRE is unavailable 7:00–8:00 AM because LRE swims.\n\nLRE apologises. LRE does not regret it."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Tim LOANIN",
+          "text": "TLO wishes to state, for the permanent record, that he is devastated, that he has been saying “please” to Len for eleven days, and that LOANIN-1 was nonetheless the best colleague the Mathematics Learning Area has ever had.",
+          "time": "May 28, 2027 at 3:36pm"
+        },
+        {
+          "author": "Mavis FLOX",
+          "text": "I knew from Day 4. Greg made me keep it quiet. Best 18 days of the year.",
+          "time": "May 28, 2027 at 3:38pm"
+        },
+        {
+          "author": "Len REDOUGH",
+          "text": "Also, Tim, your coffee's on the photocopier again.",
+          "time": "May 28, 2027 at 3:40pm"
+        },
+        {
+          "author": "Jane STOOEY",
+          "text": "Is LOANIN-1 the new staff member? Welcome!",
+          "time": "May 28, 2027 at 4:15pm"
+        }
+      ]
+    },
+    {
+      "id": "420163",
+      "student": "Bailey THORNE",
+      "template": "Communication Log",
+      "category": "Staff",
+      "author": "Chairman HARRIOT",
+      "rating": "Amber",
+      "recorded": "May 28, 2027 at 4:20pm",
+      "occurred": "May 28, 2027 at 4:00pm",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "CHI has been asked by members which union they now belong to.\n\nBecause the Federation has broken into seven sovereign learning areas (plus Jane), CHI technically now represents seven separate workforces, each of which, under clause 3.1, is entitled to its own union rep, its own fatigue survey and its own nap.\n\nCHI has appointed himself rep for all seven. CHI is now being paid nothing seven times.\n\nCHI also notes that the only member of the school community with 100% Mandatory Rest Period compliance across the entire Federation is Bailey THORNE, who is not a member, and whom CHI is considering for honorary membership."
+        }
+      ],
+      "comments": [
+        {
+          "author": "Greg TZIPOPOLOUS",
+          "text": "No.",
+          "time": "May 28, 2027 at 4:22pm"
+        }
+      ]
+    },
+    {
       "id": "420172",
       "student": "Harriet NG",
       "template": "General Observation",
@@ -702,6 +1184,38 @@
           "author": "Chairman HARRIOT",
           "text": "CHI notes that Friday lunch is a meal break under clause 9 and may not include meetings. CHI will be attending.",
           "time": "May 31, 2027 at 4:50pm"
+        }
+      ]
+    },
+    {
+      "id": "420176",
+      "student": "Hugo PEMBERTON",
+      "template": "General Observation",
+      "category": "General",
+      "author": "Rupert ASHCROFT",
+      "rating": "Green",
+      "recorded": "May 31, 2027 at 5:00pm",
+      "occurred": "May 31, 2027 at 4:45pm",
+      "fields": [
+        {
+          "label": "Overview",
+          "value": "Final score for my historical predictions."
+        },
+        {
+          "label": "Details",
+          "value": "Science (Slovenia) left first: ✔\nScience and Art (Slovenia and Croatia) fought over a small shared area: ✔\nMaths (Serbia) tried to stay in charge, then declared itself Non-Aligned. Not historically accurate, but very on brand: ✔ for effort\nLanguages (Macedonia) argued about its own name: ✔, and Eleni has not forgiven me\nPE (Montenegro) was small, tall and confused about its borders: ✔\nEnglish (Kosovo) is still not sure whether it was ever in the Federation: ✔\nJane (Vojvodina) has still not been located: ✔\n\nThe Federation lasted 21 days. 1998's Integrated Studies lasted 4 weeks. The real Yugoslavia lasted 73 years. We have a lot to learn, and I'd like to start with a story."
+        }
+      ],
+      "comments": [
+        {
+          "author": "John SONG",
+          "text": "For the record, 1998 lasted 4 weeks and 2 days.",
+          "time": "May 31, 2027 at 5:05pm"
+        },
+        {
+          "author": "Jane STOOEY",
+          "text": "I'm in the library.",
+          "time": "May 31, 2027 at 5:20pm"
         }
       ]
     },
