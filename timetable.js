@@ -58,7 +58,7 @@ function ttWeek(name) {
     const [, start, end] = BELLS[(h >> (i + 4)) % 2 ? 2 : 5];
     week[d].push({ kind: 'duty', start, end, text: `${hm(start)}: Yard Duty - (Staff Duty) - ${code}` });
   });
-  [0, 4].forEach(d => week[d].push({ kind: 'meet', start: MEETING[0], end: MEETING[1], text: `${hm(MEETING[0])}: Staff Meeting - (until 4:30) - LIB - ${code}` }));
+  [0, 4].forEach(d => week[d].push({ kind: 'meet', start: MEETING[0], end: MEETING[1], text: `${hm(MEETING[0])}: Staff Meeting - (until 4:30) - LIB - GTA` }));
   return week;
 }
 
